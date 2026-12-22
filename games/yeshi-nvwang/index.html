@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <title>夜市女王：妈妈的秘方</title>
+    <link rel="stylesheet" href="./app.css">
+  </head>
+  <body>
+    <div id="app">
+      <!--
+        容器不支持打开新页面，多视图请在单页内用 JS 切换（SPA）。
+        本工具为纯游戏功能页，不含任何站外引导内容。
+      -->
+
+      <!-- 封面 -->
+      <section class="page is-active" data-page="cover">
+        <div class="cover-frame">
+          <div class="lantern-row"><span class="lantern">夜</span><span class="lantern">市</span><span class="lantern">女</span><span class="lantern">王</span></div>
+          <h1 class="cover-title" id="gameTitle">《夜市女王：妈妈的秘方》</h1>
+          <p class="cover-sub" id="gameSubtitle"></p>
+          <p class="cover-disclaimer" id="gameDisclaimer"></p>
+          <p class="cover-desc" id="gamePremise"></p>
+          <div class="cover-actions">
+            <button id="startBtn" class="btn btn-primary btn-big" type="button">支起摊子</button>
+            <button id="continueBtn" class="btn btn-ghost btn-big" type="button" hidden>接着摆摊</button>
+            <button id="galleryBtn" class="btn btn-ghost btn-big" type="button">结局图鉴</button>
+          </div>
+          <p class="cover-note" id="coverNote"></p>
+          <p class="cover-daily" id="dailyNote" hidden>今日限定已备好：桂花小圆子 ＋ 一位赶早的客人</p>
+        </div>
+      </section>
+
+      <!-- 开局设定 -->
+      <section class="page" data-page="setup">
+        <h2 class="page-title">先定两件事</h2>
+        <p class="page-sub">摊子支在哪儿、拿手做什么——你自己说了算。</p>
+        <p class="pick-label">摊位位置</p>
+        <div class="pick-list" id="locList"></div>
+        <p class="pick-label">拿手菜系</p>
+        <div class="pick-list" id="cuiList"></div>
+        <div class="cover-actions">
+          <button id="setupGoBtn" class="btn btn-primary btn-big" type="button" disabled>开张！去买菜</button>
+        </div>
+      </section>
+
+      <!-- 白天买菜 -->
+      <section class="page" data-page="market">
+        <header class="status-bar" data-statusbar></header>
+        <h2 class="page-title" id="marketTitle">第一天 · 白天买菜</h2>
+        <p class="page-sub">今晚的出品，全看这一筐。挑好就不反悔啦。</p>
+        <div class="bundle-list" id="bundleList"></div>
+        <p class="page-note" id="marketNote"></p>
+      </section>
+
+      <!-- 夜里营业 -->
+      <section class="page" data-page="service">
+        <header class="status-bar" data-statusbar></header>
+        <p class="queue-label" id="queueLabel"></p>
+
+        <!-- 出菜 -->
+        <div id="cookPanel">
+          <div class="customer-card">
+            <div class="avatar" id="custAvatar">客</div>
+            <div class="customer-info">
+              <p class="customer-line" id="custLine"></p>
+              <p class="order-line" id="orderLine"></p>
+            </div>
+          </div>
+          <div class="cook-zone">
+            <p class="cook-tip">指针进绿区时出锅——正中间那一小段，是「火候正好」</p>
+            <div class="timing-track" id="timingTrack">
+              <div class="timing-good" id="timingGood"></div>
+              <div class="timing-perfect" id="timingPerfect"></div>
+              <div class="timing-pointer" id="timingPointer"></div>
+            </div>
+            <button id="cookBtn" class="btn btn-primary btn-big btn-cook" type="button">出锅！</button>
+          </div>
+          <div class="cook-result" id="cookResult" hidden>
+            <p class="result-main" id="resultMain"></p>
+            <p class="result-sub" id="resultSub"></p>
+            <button id="cookNextBtn" class="btn btn-primary btn-big" type="button">下一位</button>
+          </div>
+        </div>
+
+        <!-- 特殊顾客剧情 -->
+        <div id="storyPanel" hidden>
+          <div class="customer-card">
+            <div class="avatar avatar-special" id="storyAvatar">玉</div>
+            <div class="customer-info">
+              <p class="customer-name" id="storyName"></p>
+              <div class="story-lines" id="storyLines"></div>
+            </div>
+          </div>
+          <div class="choices" id="storyChoices"></div>
+          <div class="cook-result" id="storyResult" hidden>
+            <p class="result-main result-story" id="storyResultText"></p>
+            <p class="result-sub" id="storyResultSub"></p>
+            <button id="storyNextBtn" class="btn btn-primary btn-big" type="button">继续营业</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 收摊结算 -->
+      <section class="page" data-page="dayend">
+        <header class="status-bar" data-statusbar></header>
+        <h2 class="page-title" id="dayendTitle">收摊啦</h2>
+        <div class="summary-card" id="summaryCard"></div>
+        <div class="keeper-card">
+          <p class="keeper-name" id="keeperName"></p>
+          <div class="story-lines" id="keeperLines"></div>
+        </div>
+        <div class="frag-panel">
+          <p class="frag-get">获得秘方碎片</p>
+          <div class="frag-card">
+            <span class="frag-glyph" id="fragGlyph"></span>
+            <div class="frag-info">
+              <p class="frag-name" id="fragName"></p>
+              <p class="frag-step" id="fragStep"></p>
+              <p class="frag-mom" id="fragMom"></p>
+            </div>
+          </div>
+          <div class="board" id="fragBoard"></div>
+        </div>
+        <p class="hook-line" id="hookLine" hidden></p>
+        <div class="cover-actions">
+          <button id="nextDayBtn" class="btn btn-primary btn-big" type="button">天亮啦，去买菜</button>
+        </div>
+      </section>
+
+      <!-- 拼齐揭晓 -->
+      <section class="page" data-page="finale">
+        <div class="reveal-frame">
+          <p class="progress-label">秘方拼图 7 / 7 · 拼齐了</p>
+          <div class="board is-full" id="boardFull"></div>
+          <h2 class="reveal-title">秘方拼齐 · 身世揭晓</h2>
+          <div class="reveal-body" id="revealBody"></div>
+          <div class="cover-actions">
+            <button id="toEndingBtn" class="btn btn-primary btn-big" type="button">看看我的结局</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 结局 -->
+      <section class="page" data-page="ending">
+        <div class="idcard" id="endCard">
+          <p class="idcard-top">夜 市 结 局 卡</p>
+          <p class="idcard-rarity" id="endRarity"></p>
+          <div class="seal seal-small" id="endSeal">摊</div>
+          <h2 class="idcard-title" id="endTitle"></h2>
+          <p class="idcard-verdict" id="endVerdict"></p>
+          <p class="idcard-share" id="endShare"></p>
+          <div class="idcard-divider"></div>
+          <p class="idcard-text" id="endText"></p>
+          <p class="idcard-axis" id="endStats"></p>
+          <p class="idcard-axis" id="endCollect"></p>
+          <p class="idcard-foot" id="endDisclaimer"></p>
+        </div>
+        <div class="report" id="reportBox">
+          <p class="report-title">我的摆摊战报 · 无剧透版</p>
+          <div class="report-board" id="reportBoard"></div>
+          <p class="report-stats" id="reportStats"></p>
+          <p class="report-note">只晒战报不晒结局——让朋友猜猜，你拼出了什么身世。</p>
+        </div>
+        <div class="cover-actions">
+          <button id="restartBtn" class="btn btn-primary btn-big" type="button">再摆一局</button>
+          <button id="endGalleryBtn" class="btn btn-ghost btn-big" type="button">结局图鉴</button>
+          <button id="endCoverBtn" class="btn btn-ghost btn-big" type="button">回到封面</button>
+        </div>
+        <p class="cover-note">长按或截图，就能把这张结局卡留下来</p>
+      </section>
+
+      <!-- 结局图鉴 -->
+      <section class="page" data-page="gallery">
+        <h2 class="page-title">结局图鉴</h2>
+        <p class="page-sub" id="galleryRate"></p>
+        <div class="gallery-list" id="galleryList"></div>
+        <div class="cover-actions">
+          <button id="galleryBackBtn" class="btn btn-ghost btn-big" type="button">返回</button>
+        </div>
+      </section>
+    </div>
+
+    <div class="toast" id="toast" hidden></div>
+
+    <!-- 脚本必须外置（容器 CSP 禁止内联脚本与行内事件）。
+         开发/构建期保持 type="module"，打包时由脚手架自动重建为经典脚本。 -->
+      <script src="./app.js"></script>
+  </body>
+</html>
