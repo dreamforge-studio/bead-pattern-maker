@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <title>鉴宝人：六十件赝品</title>
+    <link rel="stylesheet" href="./app.css">
+  </head>
+  <body>
+    <div id="app">
+      <!--
+        容器不支持打开新页面，多视图请在单页内用 JS 切换（SPA）。
+        本工具为纯游戏功能页，不含任何站外引导内容。
+      -->
+
+      <!-- 封面 -->
+      <section class="page is-active" data-page="cover">
+        <div class="cover-frame">
+          <div class="seal-row"><span class="seal">鉴</span><span class="seal">宝</span></div>
+          <h1 class="cover-title" id="gameTitle">《鉴宝人：六十件赝品》</h1>
+          <p class="cover-sub" id="gameSubtitle"></p>
+          <p class="cover-disclaimer" id="gameDisclaimer"></p>
+          <p class="cover-desc" id="gamePremise"></p>
+          <div class="howto-card">
+            <p class="howto-title">怎么鉴</p>
+            <p class="howto-text" id="gameHowto"></p>
+          </div>
+          <div class="cover-actions">
+            <button id="startBtn" class="btn btn-primary btn-big" type="button">开始鉴定</button>
+            <button id="continueBtn" class="btn btn-ghost btn-big" type="button" hidden>接着鉴</button>
+            <button id="galleryBtn" class="btn btn-ghost btn-big" type="button">段位图鉴</button>
+          </div>
+          <p class="cover-note" id="coverNote"></p>
+        </div>
+      </section>
+
+      <!-- 幕首 -->
+      <section class="page" data-page="actintro">
+        <header class="status-bar" data-statusbar></header>
+        <h2 class="page-title" id="actTitle"></h2>
+        <div class="story-lines" id="actIntro"></div>
+        <p class="progress-label" id="actBoardLabel"></p>
+        <div class="board" id="actBoard"></div>
+        <div class="cover-actions">
+          <button id="actGoBtn" class="btn btn-primary btn-big" type="button">看第一件</button>
+        </div>
+      </section>
+
+      <!-- 鉴定 -->
+      <section class="page" data-page="item">
+        <header class="status-bar" data-statusbar></header>
+        <p class="queue-label" id="lotLabel"></p>
+        <p class="beat-line" id="beatLine" hidden></p>
+        <div class="lot-card">
+          <div class="lot-head">
+            <h3 class="lot-name" id="lotName"></h3>
+            <span class="lot-cat" id="lotCat"></span>
+          </div>
+          <p class="lot-source" id="lotSource"></p>
+          <p class="lot-desc" id="lotDesc"></p>
+        </div>
+
+        <div id="judgePanel">
+          <p class="pick-label">三处细节 · 点开慢慢看</p>
+          <div class="detail-list" id="detailList"></div>
+          <div class="eye-box">
+            <button id="eyeBtn" class="btn btn-eye" type="button">用估价之眼看一眼</button>
+            <p class="eye-text" id="eyeText" hidden></p>
+            <p class="eye-note" id="eyeNote"></p>
+          </div>
+          <p class="pick-label">你的判定</p>
+          <div class="verdict-row">
+            <button id="trueBtn" class="btn btn-verdict" type="button">真品</button>
+            <button id="fakeBtn" class="btn btn-verdict btn-verdict-fake" type="button">赝品</button>
+          </div>
+        </div>
+
+        <div id="resultPanel" hidden>
+          <div class="result-card">
+            <p class="result-main" id="resultMain"></p>
+            <p class="result-sub" id="resultSub"></p>
+            <p class="result-explain" id="resultExplain"></p>
+            <p class="result-after" id="resultAfter" hidden></p>
+          </div>
+          <div class="frag-panel" id="fragPanel" hidden>
+            <p class="frag-get">拼图碎片 +1</p>
+            <div class="frag-card">
+              <span class="frag-glyph" id="fragGlyph"></span>
+              <div class="frag-info">
+                <p class="frag-name" id="fragName"></p>
+                <p class="frag-step" id="fragProve"></p>
+              </div>
+            </div>
+          </div>
+          <p class="progress-label" id="boardLabel"></p>
+          <div class="board" id="fragBoard"></div>
+          <div class="cover-actions">
+            <button id="nextBtn" class="btn btn-primary btn-big" type="button">下一件</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 幕末结算 -->
+      <section class="page" data-page="actend">
+        <header class="status-bar" data-statusbar></header>
+        <h2 class="page-title" id="actEndTitle"></h2>
+        <div class="summary-card" id="actSummary"></div>
+        <div class="story-lines" id="actEndText"></div>
+        <p class="progress-label" id="actEndBoardLabel"></p>
+        <div class="board" id="actEndBoard"></div>
+        <p class="hook-line" id="hookLine" hidden></p>
+        <div class="cover-actions">
+          <button id="actNextBtn" class="btn btn-primary btn-big" type="button">进入下一幕</button>
+        </div>
+      </section>
+
+      <!-- 压轴开箱前 -->
+      <section class="page" data-page="curtain">
+        <div class="reveal-frame">
+          <p class="progress-label">第六十件 · 压轴</p>
+          <div class="story-lines story-lines-big" id="curtainBody"></div>
+          <div class="cover-actions">
+            <button id="curtainBtn" class="btn btn-primary btn-big" type="button">开箱</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 拼图揭晓 -->
+      <section class="page" data-page="finale">
+        <div class="reveal-frame">
+          <p class="progress-label" id="finaleLabel"></p>
+          <div class="board is-full" id="boardFull"></div>
+          <h2 class="reveal-title">拼图揭晓</h2>
+          <div class="reveal-body" id="revealBody"></div>
+          <div class="cover-actions">
+            <button id="toEndingBtn" class="btn btn-primary btn-big" type="button">看看我的段位</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 结局 -->
+      <section class="page" data-page="ending">
+        <div class="idcard" id="endCard">
+          <p class="idcard-top">鉴 宝 师 段 位 卡</p>
+          <p class="idcard-rarity" id="endRarity"></p>
+          <div class="seal seal-small" id="endSeal">眼</div>
+          <h2 class="idcard-title" id="endTitle"></h2>
+          <p class="idcard-verdict" id="endVerdict"></p>
+          <p class="idcard-share" id="endShare"></p>
+          <div class="idcard-divider"></div>
+          <p class="idcard-text" id="endText"></p>
+          <p class="idcard-axis" id="endStats"></p>
+          <p class="idcard-axis" id="endCollect"></p>
+          <p class="idcard-foot" id="endDisclaimer"></p>
+        </div>
+        <div class="report" id="reportBox">
+          <p class="report-title">我的鉴宝战报 · 无剧透版</p>
+          <div class="report-board" id="reportBoard"></div>
+          <p class="report-stats" id="reportStats"></p>
+          <p class="report-note">只晒战报不晒真相——让朋友猜猜，你拼出了什么。</p>
+        </div>
+        <div class="cover-actions">
+          <button id="restartBtn" class="btn btn-primary btn-big" type="button">再鉴一局</button>
+          <button id="endGalleryBtn" class="btn btn-ghost btn-big" type="button">段位图鉴</button>
+          <button id="endCoverBtn" class="btn btn-ghost btn-big" type="button">回到封面</button>
+        </div>
+        <p class="cover-note">长按或截图，就能把这张段位卡留下来</p>
+      </section>
+
+      <!-- 段位图鉴 -->
+      <section class="page" data-page="gallery">
+        <h2 class="page-title">段位图鉴</h2>
+        <p class="page-sub" id="galleryRate"></p>
+        <div class="gallery-list" id="galleryList"></div>
+        <div class="cover-actions">
+          <button id="galleryBackBtn" class="btn btn-ghost btn-big" type="button">返回</button>
+        </div>
+      </section>
+    </div>
+
+    <div class="toast" id="toast" hidden></div>
+
+    <!-- 脚本必须外置（容器 CSP 禁止内联脚本与行内事件）。
+         开发/构建期保持 type="module"，打包时由脚手架自动重建为经典脚本。 -->
+      <script src="./app.js"></script>
+  </body>
+</html>
