@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <title>你的豪门身世卡</title>
+    <link rel="stylesheet" href="./app.css">
+  </head>
+  <body>
+    <div id="app">
+      <!--
+        容器不支持打开新页面，多视图请在单页内用 JS 切换（SPA）。
+        本工具为纯游戏功能页：无联系方式、无二维码、无任何站外引导文案。
+      -->
+
+      <!-- 封面 -->
+      <section class="page is-active" data-page="cover">
+        <div class="cover-frame">
+          <div class="seal">卡</div>
+          <h1 class="cover-title" id="gameTitle">《你的豪门身世卡》</h1>
+          <p class="cover-sub" id="gameSubtitle"></p>
+          <p class="cover-disclaimer" id="gameDisclaimer"></p>
+          <p class="cover-desc" id="gamePremise"></p>
+          <div class="cover-actions">
+            <button id="startBtn" class="btn btn-primary btn-big" type="button">开始拼图</button>
+            <button id="continueBtn" class="btn btn-ghost btn-big" type="button" hidden>继续拼图</button>
+          </div>
+          <p class="cover-note">身世测试 · 14 题 · 约 3 分钟 · 进度自动保存</p>
+        </div>
+      </section>
+
+      <!-- 答题 -->
+      <section class="page" data-page="quiz">
+        <header class="quiz-head">
+          <p class="progress-label" id="progressLabel">身世拼图 0 / 14</p>
+          <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+          <div class="board" id="board"></div>
+        </header>
+
+        <div class="prehook" id="preHook" hidden></div>
+
+        <div class="scene-card">
+          <p class="q-label" id="qLabel"></p>
+          <p class="scene-text" id="sceneText"></p>
+          <p class="ask-text" id="askText"></p>
+        </div>
+
+        <div class="choices" id="choicesBox" hidden></div>
+
+        <div class="frag-panel" id="fragPanel" hidden>
+          <p class="frag-get" id="fragGet">获得身世碎片</p>
+          <div class="frag-card">
+            <span class="frag-glyph" id="fragGlyph"></span>
+            <div class="frag-info">
+              <p class="frag-name" id="fragName"></p>
+              <p class="frag-desc" id="fragDesc"></p>
+            </div>
+          </div>
+          <p class="frag-key" id="fragKey" hidden></p>
+          <button id="fragNextBtn" class="btn btn-primary btn-big" type="button">收好碎片，继续</button>
+        </div>
+
+        <div class="quiz-foot">
+          <button id="backCoverBtn" class="btn btn-ghost" type="button">回到封面</button>
+        </div>
+      </section>
+
+      <!-- 揭晓 -->
+      <section class="page" data-page="reveal">
+        <div class="reveal-frame">
+          <p class="progress-label">身世拼图 14 / 14</p>
+          <div class="board is-full" id="boardFull"></div>
+          <h2 class="reveal-title" id="revealTitle"></h2>
+          <div class="reveal-body" id="revealBody"></div>
+          <div class="cover-actions">
+            <button id="toCardBtn" class="btn btn-primary btn-big" type="button">查看我的身世卡</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 身世卡 -->
+      <section class="page" data-page="card">
+        <div class="idcard" id="idCard">
+          <p class="idcard-top">身 世 卡</p>
+          <p class="idcard-rarity" id="cardRarity"></p>
+          <div class="seal seal-small" id="cardSeal">卡</div>
+          <h2 class="idcard-title" id="cardTitle"></h2>
+          <p class="idcard-verdict" id="cardVerdict"></p>
+          <p class="idcard-share" id="cardShare"></p>
+          <div class="idcard-divider"></div>
+          <p class="idcard-text" id="cardText"></p>
+          <p class="idcard-axis" id="cardAxis"></p>
+          <p class="idcard-compat" id="cardCompat"></p>
+          <div class="idcard-frags" id="cardFrags"></div>
+          <p class="idcard-foot" id="cardDisclaimer"></p>
+        </div>
+        <div class="report" id="reportBox">
+          <p class="report-title">我的拼图战报 · 无剧透版</p>
+          <div class="report-grid" id="reportGrid"></div>
+          <p class="report-legend">每一格，是你那一题的心之所向：<span class="lg lg-wen">温情</span><span class="lg lg-qing">清醒</span><span class="lg lg-shuai">率真</span><span class="lg lg-gu">骨气</span></p>
+          <p class="report-note">只晒战报不晒结局——让朋友先猜，你是谁。</p>
+        </div>
+        <div class="cover-actions">
+          <button id="restartBtn" class="btn btn-primary btn-big" type="button">再测一次</button>
+          <button id="cardCoverBtn" class="btn btn-ghost btn-big" type="button">回到封面</button>
+        </div>
+        <p class="cover-note">长按或截图，就能把这张身世卡留下来</p>
+      </section>
+    </div>
+
+    <div class="toast" id="toast" hidden></div>
+
+    <!-- 脚本必须外置（容器 CSP 禁止内联脚本与行内事件）。
+         开发/构建期保持 type="module"，打包时由脚手架自动重建为经典脚本。 -->
+      <script src="./app.js"></script>
+  </body>
+</html>
