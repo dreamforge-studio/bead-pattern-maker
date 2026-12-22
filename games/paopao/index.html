@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>泡泡没烦恼</title>
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%;overscroll-behavior:none;font-family:system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+#app{max-width:min(100vw,calc(100dvh*9/16));margin:0 auto;height:100dvh;position:relative;overflow:hidden;background:linear-gradient(180deg,#ffe3f1,#d8f3ff 55%,#fff6d8)}
+h1{position:absolute;top:4%;width:100%;text-align:center;font-size:34px;color:#ff4d8d;margin:0;text-shadow:0 2px 0 #fff}
+#score{position:absolute;top:11%;width:100%;text-align:center;font-size:18px;color:#555}
+.bubble{position:absolute;border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;touch-action:manipulation;box-shadow:inset -8px -10px 18px rgba(255,255,255,.55),inset 6px 8px 14px rgba(255,255,255,.9),0 6px 16px rgba(0,0,0,.08);animation:float linear forwards;user-select:none}
+@keyframes float{from{transform:translateY(110dvh)}to{transform:translateY(-20dvh)}}
+.pop{position:absolute;font-size:22px;pointer-events:none;animation:up .7s ease-out forwards}
+@keyframes up{to{transform:translateY(-60px);opacity:0}}
+#tip{position:absolute;bottom:5%;width:100%;text-align:center;color:#888;font-size:15px}
+</style></head><body>
+<div id="app"><h1>泡泡没烦恼</h1><div id="score">戳破泡泡，把快乐收进来 · 已戳 0 个</div><div id="tip">点一点泡泡，烦恼全飘走</div></div>
+<script>
+const app=document.getElementById('app'),scoreEl=document.getElementById('score');
+const faces=['😊','😄','🥰','😌','🤗','😋','🌈','⭐','🍬','🎈'];
+const colors=['rgba(255,183,213,.75)','rgba(168,230,255,.75)','rgba(255,240,168,.8)','rgba(193,255,193,.75)','rgba(221,196,255,.75)'];
+let score=0;
+function spawn(){
+  const b=document.createElement('div');b.className='bubble';
+  const s=64+Math.random()*56;b.style.width=b.style.height=s+'px';
+  b.style.left=(Math.random()*78+4)+'%';b.style.top='0';
+  b.style.background=colors[Math.floor(Math.random()*colors.length)];
+  b.style.fontSize=(s*0.45)+'px';b.textContent=faces[Math.floor(Math.random()*faces.length)];
+  b.style.animationDuration=(6+Math.random()*5)+'s';
+  b.onclick=e=>{score++;scoreEl.textContent='戳破泡泡，把快乐收进来 · 已戳 '+score+' 个';
+    const p=document.createElement('div');p.className='pop';p.textContent='✨+1';
+    p.style.left=b.style.left;p.style.top=(e.clientY-20)+'px';app.appendChild(p);
+    setTimeout(()=>p.remove(),750);b.remove();};
+  b.onanimationend=()=>b.remove();app.appendChild(b);
+}
+setInterval(spawn,650);for(let i=0;i<5;i++)setTimeout(spawn,i*200);
+</script></body></html>
