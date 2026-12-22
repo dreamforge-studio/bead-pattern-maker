@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <title>侯府小厨娘</title>
+    <link rel="stylesheet" href="./app.css">
+  </head>
+  <body>
+    <div id="app">
+      <!--
+        容器不支持打开新页面，多视图请在单页内用 JS 切换（SPA）。
+        每个 .page 是一个全屏子容器，通过 .is-active 控制显示。
+        本工具为纯游戏功能页：无联系方式、无二维码、无任何站外引导文案。
+      -->
+
+      <!-- 封面 -->
+      <section class="page is-active" data-page="cover">
+        <div class="cover-frame">
+          <div class="seal">厨</div>
+          <h1 class="cover-title" id="gameTitle">《侯府小厨娘》</h1>
+          <p class="cover-sub" id="gameSubtitle">一灶烟火起，半府人心动</p>
+          <p class="cover-disclaimer" id="gameDisclaimer"></p>
+          <p class="cover-desc">
+            你是新入府的小厨娘。灶火、人情、席面与前程，<br />
+            都在一饮一啄的选择里。谨言慎行，或放手一搏？
+          </p>
+          <div class="cover-actions">
+            <button id="startBtn" class="btn btn-primary btn-big" type="button">开始游戏</button>
+            <button id="continueBtn" class="btn btn-ghost btn-big" type="button" hidden>继续游戏</button>
+            <button id="cookbookBtnCover" class="btn btn-ghost btn-big" type="button">菜谱手账</button>
+          </div>
+          <div class="daily-card" id="dailyCard" hidden>
+            <p class="daily-label">今日灶台</p>
+            <p class="daily-dish" id="dailyDish"></p>
+            <p class="daily-tip" id="dailyTip"></p>
+          </div>
+          <p class="cover-note">古风厨房 · 文字模拟 · 进度自动保存</p>
+        </div>
+      </section>
+
+      <!-- 剧情 -->
+      <section class="page" data-page="story">
+        <header class="story-head">
+          <p class="chapter-label" id="chapterLabel"></p>
+          <h2 class="node-title" id="nodeTitle"></h2>
+        </header>
+
+        <div class="stats-bar" id="statsBar"></div>
+
+        <div class="story-card">
+          <p class="story-text" id="storyText"></p>
+          <p class="result-meta" id="resultMeta" hidden></p>
+        </div>
+
+        <div class="choices" id="choicesBox" hidden></div>
+
+        <div class="story-foot">
+          <button id="cookbookBtn" class="btn btn-ghost" type="button">菜谱手账</button>
+          <button id="backCoverBtn" class="btn btn-ghost" type="button">回到封面</button>
+        </div>
+      </section>
+
+      <!-- 结局 -->
+      <section class="page" data-page="ending">
+        <div class="ending-frame">
+          <p class="chapter-label" id="endingChapter">结局</p>
+          <h2 class="ending-title" id="endingTitle"></h2>
+          <div class="stats-bar is-center" id="endingStats"></div>
+          <p class="ending-text" id="endingText"></p>
+          <div class="cover-actions">
+            <button id="shareEndingBtn" class="btn btn-primary btn-big" type="button">分享我的结局</button>
+            <button id="restartBtn" class="btn btn-ghost btn-big" type="button">换个活法，再来一局</button>
+            <button id="cookbookBtnEnding" class="btn btn-ghost btn-big" type="button">菜谱手账</button>
+            <button id="endingCoverBtn" class="btn btn-ghost btn-big" type="button">回到封面</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- 菜谱手账 -->
+      <section class="page" data-page="cookbook">
+        <header class="story-head">
+          <p class="chapter-label">手 账</p>
+          <h2 class="node-title">菜谱手账</h2>
+          <p class="dish-count" id="dishCount"></p>
+        </header>
+        <div class="dish-grid" id="dishGrid"></div>
+        <div class="story-foot">
+          <button id="cookbookBack" class="btn btn-primary" type="button">返 回</button>
+        </div>
+      </section>
+    </div>
+
+    <div class="toast" id="toast" hidden></div>
+
+    <!-- 脚本必须外置（容器 CSP 禁止内联脚本与行内事件）。
+         开发/构建期保持 type="module"，Vite 才能把 import 打包进单文件；
+         打包时由脚手架自动重建为经典脚本（容器离线加载 module 解析不可靠）。 -->
+      <script src="./app.js"></script>
+      <script src="./enhance.js"></script>
+  </body>
+</html>
