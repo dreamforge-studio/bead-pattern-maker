@@ -1,0 +1,132 @@
+/* Dreamforge CYBERPUNK edition 2026-12-24 — replaces ink visual entirely.
+   Near-black void, neon cyan + magenta, acid yellow accent, scanlines,
+   perspective grid, clipped corners, glitch title. Layout from ink.css. */
+:root{--cy:#00f0ff;--mg:#ff2a6d;--yl:#fcee0a;--void:#05060f;--panel:#0b0e1e;--panel2:#10142b;--txt:#e8f6ff;--dim:#9fb3c8;--line:rgba(0,240,255,.35);--line-soft:rgba(0,240,255,.16)}
+body.atelier{background:var(--void)!important;color:var(--txt)!important;font-family:"Segoe UI","PingFang SC","Microsoft YaHei",system-ui,sans-serif!important;
+ background-image:radial-gradient(900px 520px at 88% -8%,rgba(255,42,109,.28),transparent 60%),radial-gradient(1000px 640px at -10% 22%,rgba(0,240,255,.22),transparent 60%),linear-gradient(180deg,#070818,#05060f 55%,#0a0618)!important}
+body.atelier::before{content:"";position:fixed;inset:0;z-index:1;pointer-events:none;opacity:.5;mix-blend-mode:normal;
+ background-image:repeating-linear-gradient(0deg,rgba(0,240,255,.05) 0 1px,transparent 1px 4px),linear-gradient(rgba(0,240,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(0,240,255,.06) 1px,transparent 1px);
+ background-size:100% 4px,56px 56px,56px 56px}
+body.atelier .ink-mountains,body.atelier .seal-stamp{display:none!important}
+body.atelier .hero-ghost{display:block!important;color:transparent!important;-webkit-text-stroke:1px rgba(0,240,255,.22);font-family:ui-monospace,Menlo,monospace!important;text-shadow:none}
+body.atelier .marquee{display:block!important;background:var(--yl)!important;color:#0a0a00!important;border:0!important;transform:rotate(-1.2deg) scale(1.02);box-shadow:0 0 34px rgba(252,238,10,.45)}
+body.atelier .marquee-track{font-family:ui-monospace,Menlo,monospace!important;font-weight:800;letter-spacing:.22em}
+/* topbar */
+body.atelier .topbar{background:rgba(5,6,15,.86)!important;color:var(--txt)!important;border-bottom:1px solid var(--cy)!important;box-shadow:0 1px 0 rgba(255,42,109,.8),0 18px 40px -20px rgba(0,240,255,.55)!important;backdrop-filter:blur(12px)}
+body.atelier .brand img{border:1px solid var(--cy)!important;border-radius:0!important;box-shadow:0 0 16px rgba(0,240,255,.6)}
+body.atelier .brand h1{font-family:ui-monospace,Menlo,monospace!important;letter-spacing:.08em;color:#fff;text-shadow:2px 0 var(--mg),-2px 0 var(--cy)}
+body.atelier .brand p{color:var(--dim)!important}
+body.atelier .site-nav a{color:var(--txt)!important;font-family:ui-monospace,Menlo,monospace;letter-spacing:.12em}
+body.atelier .site-nav a:hover{color:var(--cy)!important;text-shadow:0 0 12px var(--cy)}
+body.atelier .site-nav a.nav-cta{background:var(--mg)!important;color:#fff!important;border-radius:0!important;clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px);box-shadow:0 0 22px rgba(255,42,109,.65)}
+body.atelier .lang-select{background:var(--panel)!important;color:var(--cy)!important;border:1px solid var(--cy)!important;border-radius:0!important}
+/* hero */
+body.atelier .hero{background:transparent!important;color:var(--txt)!important;min-height:0}
+body.atelier .hero::after{content:"";display:block!important;position:absolute;left:0;right:0;bottom:0;height:210px;pointer-events:none;
+ background:linear-gradient(transparent,rgba(255,42,109,.16)),repeating-linear-gradient(90deg,rgba(0,240,255,.35) 0 1px,transparent 1px 72px),repeating-linear-gradient(0deg,rgba(0,240,255,.3) 0 1px,transparent 1px 34px);
+ transform:perspective(420px) rotateX(58deg);transform-origin:bottom;mask-image:linear-gradient(transparent,#000 55%)}
+body.atelier .hero-inner{padding-bottom:150px}
+body.atelier .ink-rail{font-family:ui-monospace,Menlo,monospace!important;color:var(--cy)!important;letter-spacing:.55em;text-shadow:0 0 14px rgba(0,240,255,.8);border-right:1px solid var(--line)!important}
+body.atelier .eyebrow2{color:var(--yl)!important;font-family:ui-monospace,Menlo,monospace;letter-spacing:.3em}
+body.atelier .eyebrow2::before{background:var(--yl)!important;width:46px;height:3px;box-shadow:0 0 12px var(--yl)}
+body.atelier .hero-title,body.atelier .atelier-works .hero h2{font-family:"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif!important;font-weight:900!important;color:#fff!important;-webkit-text-fill-color:#fff!important;text-shadow:3px 0 rgba(255,42,109,.85),-3px 0 rgba(0,240,255,.85),0 0 34px rgba(0,240,255,.35)!important;letter-spacing:.01em}
+body.atelier .hero-title em,body.atelier .hero h2 em{color:var(--cy)!important;-webkit-text-fill-color:var(--cy)!important;background:none!important;text-shadow:0 0 22px rgba(0,240,255,.9),3px 0 rgba(255,42,109,.7)!important}
+body.atelier .hero-sub,body.atelier .hero .lead{color:var(--dim)!important}
+body.atelier .hero-sub strong{color:#fff}
+body.atelier .trust-strip li{color:var(--dim)!important;background:none!important}
+body.atelier .trust-strip li+li::before{color:var(--mg)}
+body.atelier .btn{border:1px solid var(--cy)!important;border-radius:0!important;clip-path:polygon(12px 0,100% 0,100% calc(100% - 12px),calc(100% - 12px) 100%,0 100%,0 12px);background:rgba(0,240,255,.08)!important;color:var(--cy)!important;font-family:ui-monospace,Menlo,monospace;letter-spacing:.1em;box-shadow:none!important}
+body.atelier .btn:hover{background:var(--cy)!important;color:#001318!important;box-shadow:0 0 28px rgba(0,240,255,.7)}
+body.atelier .btn-primary{background:var(--mg)!important;border-color:var(--mg)!important;color:#fff!important}
+body.atelier .btn-primary:hover{background:var(--yl)!important;color:#111!important}
+body.atelier .hero-stage{transform:none}
+body.atelier .compare{outline:none!important;border:1px solid var(--cy)!important;box-shadow:0 0 0 1px rgba(255,42,109,.55),0 0 44px rgba(0,240,255,.4),18px 18px 0 rgba(255,42,109,.35)!important;background:#0b0e1e}
+body.atelier .cmp-label{background:rgba(5,6,15,.85)!important;color:var(--cy)!important;font-family:ui-monospace,monospace;border:1px solid var(--cy);border-radius:0}
+body.atelier .cmp-label-r{background:rgba(255,42,109,.9)!important;color:#fff!important;border-color:var(--mg)}
+body.atelier .cmp-handle{background:var(--yl)!important;box-shadow:0 0 14px var(--yl)}
+body.atelier .cmp-grip{background:var(--yl)!important;color:#111!important;border:0;border-radius:0;clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%)}
+body.atelier .hero-stats b{color:var(--yl)!important;font-family:ui-monospace,Menlo,monospace!important;text-shadow:0 0 16px rgba(252,238,10,.6)}
+body.atelier .hero-stats span{color:var(--dim)!important}
+/* sections */
+body.atelier .card{background:rgba(11,14,30,.72)!important;border:1px solid var(--line-soft)!important;border-top:2px solid var(--cy)!important;box-shadow:0 0 40px -18px rgba(0,240,255,.5);color:var(--txt)}
+body.atelier .card>h2{font-family:"Segoe UI","PingFang SC",sans-serif!important;font-weight:900;color:#fff;text-shadow:2px 0 rgba(255,42,109,.7),-2px 0 rgba(0,240,255,.7)}
+body.atelier .card>h2::after{background:linear-gradient(90deg,var(--mg),var(--cy),transparent)!important;height:3px;width:170px;box-shadow:0 0 12px rgba(255,42,109,.7)}
+body.atelier .spec-strip{border-top:1px solid var(--line)!important;border-bottom:1px solid var(--line-soft)!important;background:rgba(11,14,30,.6)}
+body.atelier .spec-num{color:var(--cy)!important;font-family:ui-monospace,Menlo,monospace!important;text-shadow:0 0 18px rgba(0,240,255,.65);-webkit-text-fill-color:var(--cy)!important}
+body.atelier .spec-label{color:var(--dim)!important}
+body.atelier #step-upload{background:linear-gradient(160deg,#12082b,#05060f)!important;border:1px solid var(--mg)!important;box-shadow:0 0 46px -14px rgba(255,42,109,.65)}
+body.atelier .step{border:1px solid var(--yl)!important;color:var(--yl)!important;border-radius:0!important;font-family:ui-monospace,monospace;box-shadow:0 0 14px rgba(252,238,10,.5)}
+body.atelier .dropzone{border:2px dashed var(--cy)!important;background:rgba(0,240,255,.05)!important}
+body.atelier .dropzone:hover,body.atelier .dropzone.dragover{background:rgba(255,42,109,.16)!important}
+body.atelier .example,body.atelier .how-steps li{background:var(--panel)!important;border:1px solid var(--line-soft)!important;box-shadow:none!important;transform:none!important}
+body.atelier .example figcaption,body.atelier .guide-text h3,body.atelier .how-steps li strong{color:#fff;font-family:inherit}
+body.atelier .example-tip,body.atelier .guide-text p,body.atelier .faq-item p{color:var(--dim)!important}
+body.atelier #size-guide .table-wrap{background:var(--panel)!important;border:1px solid var(--line-soft)!important}
+body.atelier th{color:var(--cy)}body.atelier td{color:var(--txt)}
+body.atelier th,body.atelier td{border-bottom:1px solid var(--line-soft)!important}
+body.atelier .guide-step{border-top:1px solid var(--line-soft)!important}
+body.atelier .guide-step img{outline:none!important;border:1px solid var(--cy)!important;box-shadow:12px 12px 0 rgba(0,240,255,.22)}
+body.atelier .feature-list li{border-top:1px solid var(--line-soft)!important;color:var(--txt)}
+body.atelier .feature-list li::before{content:">>"!important;color:var(--mg)!important;font-family:ui-monospace,monospace;font-size:.8rem}
+body.atelier .how-steps li{border-top:3px solid var(--mg)!important;color:var(--dim)}
+body.atelier #pricing{background:linear-gradient(170deg,#160a33,#05060f)!important;color:var(--txt)}
+body.atelier .price-card{background:var(--panel2)!important;color:var(--txt)!important;border:1px solid var(--line)!important;clip-path:polygon(0 0,calc(100% - 22px) 0,100% 22px,100% 100%,22px 100%,0 calc(100% - 22px))}
+body.atelier .price-card.popular{background:#1a0f38!important;box-shadow:0 0 40px -8px rgba(255,42,109,.75)}
+body.atelier .price-card .price{color:var(--yl)!important;font-family:ui-monospace,Menlo,monospace!important;text-shadow:0 0 16px rgba(252,238,10,.55)}
+body.atelier .price-card .badge{background:var(--yl)!important;color:#111!important;border-radius:0;font-family:ui-monospace,monospace}
+body.atelier .license-controls input{background:rgba(0,240,255,.06)!important;border:1px solid var(--cy)!important;border-radius:0!important;color:#fff!important}
+body.atelier .faq-item{border-top:1px solid var(--line-soft)!important}
+body.atelier .faq-item summary{color:#fff}
+/* works */
+body.atelier .works-rail{border-top:2px solid var(--mg)!important;background:rgba(11,14,30,.7);padding:22px 18px}
+body.atelier .works-rail .rail-title{color:var(--yl)!important;font-family:ui-monospace,monospace!important;letter-spacing:.3em}
+body.atelier .chip{color:var(--dim)!important;border-bottom:1px solid var(--line-soft)!important;font-family:ui-monospace,monospace}
+body.atelier .chip::before{border-color:var(--cy)!important;border-radius:0}
+body.atelier .chip:hover{color:var(--cy)!important}
+body.atelier .chip[aria-pressed="true"]{background:rgba(0,240,255,.14)!important;color:var(--cy)!important;text-shadow:0 0 10px rgba(0,240,255,.8)}
+body.atelier .chip[aria-pressed="true"]::before{background:var(--mg)!important;border-color:var(--mg)!important;box-shadow:0 0 10px var(--mg)}
+body.atelier .work-count{color:var(--yl)!important;font-family:ui-monospace,monospace}
+body.atelier .work{background:var(--panel)!important;border:1px solid var(--line-soft)!important;box-shadow:none!important;transform:none!important;clip-path:polygon(0 0,calc(100% - 18px) 0,100% 18px,100% 100%,0 100%)}
+body.atelier .work:hover{border-color:var(--cy)!important;box-shadow:0 0 34px -8px rgba(0,240,255,.65)}
+body.atelier .work-media,body.atelier .work .thumb{border:1px solid rgba(0,240,255,.4)!important;background:#000}
+body.atelier .work h3{color:#fff;font-family:inherit!important;font-weight:800}
+body.atelier .work p{color:var(--dim)!important}
+body.atelier .work .body::before{color:var(--mg)!important;font-family:ui-monospace,monospace;text-shadow:0 0 10px rgba(255,42,109,.8)}
+body.atelier .tag{color:var(--yl)!important;font-family:ui-monospace,monospace;letter-spacing:.22em}
+body.atelier .work .spec{color:var(--cy)!important;border-top:1px solid var(--line-soft)!important}
+body.atelier .fineprint,body.atelier .works-more{color:var(--dim)!important}
+body.atelier .cta-band{background:linear-gradient(150deg,#1a0f38,#05060f)!important;border:1px solid var(--mg)!important;box-shadow:0 0 46px -14px rgba(255,42,109,.7)}
+body.atelier .cta-band h2{color:#fff!important;font-family:inherit!important;font-weight:900;text-shadow:3px 0 rgba(255,42,109,.8),-3px 0 rgba(0,240,255,.8)}
+body.atelier .btn-light{background:var(--yl)!important;color:#111!important;border-color:var(--yl)!important}
+body.atelier .btn-outline-light{background:transparent!important;color:var(--cy)!important;border-color:var(--cy)!important;box-shadow:none!important}
+body.atelier footer{background:#03040a!important;color:var(--dim)!important;border-top:1px solid var(--cy)!important}
+body.atelier footer a{color:var(--cy)!important}
+body.atelier .footer-cols{border-top:1px solid var(--line-soft)!important}
+body.atelier .visit-band .vb-label{color:var(--mg)!important;font-family:ui-monospace,monospace}
+body.atelier .visit-band .vb-num{color:var(--cy)!important;font-family:ui-monospace,Menlo,monospace!important;text-shadow:0 0 20px rgba(0,240,255,.8)}
+body.atelier .visit-band .vb-note{color:var(--dim)!important}
+body.atelier .modal-box{background:var(--panel2)!important;color:var(--txt);border:1px solid var(--cy)!important;outline:none!important}
+/* entry veil + work scene: cyber, no ink */
+.ink-veil{background:#05060f!important}
+.ink-veil svg{display:none!important}
+.ink-veil .veil-word{font-family:ui-monospace,Menlo,monospace!important;color:#fff!important;letter-spacing:.4em;text-shadow:3px 0 var(--mg),-3px 0 var(--cy),0 0 30px rgba(0,240,255,.7)}
+.ink-veil .veil-seal{background:var(--mg)!important;color:#fff!important;font-family:ui-monospace,monospace!important;border-radius:0!important;transform:none;box-shadow:0 0 24px rgba(255,42,109,.8)}
+.ink-veil.spread{background:radial-gradient(circle at var(--x,50%) var(--y,50%),#1a0f38 0,#05060f 60%)!important}
+.ink-scene .scene-bg{background:radial-gradient(1000px 620px at 50% 8%,#1c0f42,#05060f 65%)!important}
+.ink-scene .scene-bg svg{display:none!important}
+.ink-scene .scene-mist{background:radial-gradient(50% 100% at 50% 50%,rgba(0,240,255,.22),transparent 70%)!important}
+.ink-scene .scene-frame{background:#0b0e1e!important;border:1px solid var(--cy);box-shadow:0 0 50px rgba(0,240,255,.45),16px 16px 0 rgba(255,42,109,.35)!important;transform:none!important}
+.ink-scene .scene-cap{color:var(--txt)!important}
+.ink-scene .scene-cap h3{font-family:inherit!important;font-weight:900;color:#fff;text-shadow:2px 0 rgba(255,42,109,.8),-2px 0 rgba(0,240,255,.8)}
+.ink-scene .scene-cap p{color:var(--dim)!important}
+.ink-scene .scene-spec{color:var(--cy)!important}
+.ink-scene .scene-close{border:1px solid var(--mg)!important;color:#fff!important;border-radius:0!important;background:rgba(255,42,109,.25)!important}
+.ink-scene .scene-rail{color:rgba(0,240,255,.65)!important;font-family:ui-monospace,monospace!important}
+.work-open span{font-family:ui-monospace,monospace!important;background:rgba(5,6,15,.8)!important;color:var(--yl)!important;border:1px solid var(--yl);border-radius:0!important;letter-spacing:.25em}
+@media(max-width:680px){body.atelier .hero-inner{padding-bottom:120px}body.atelier .hero-ghost{font-size:5.5rem}}
+/* fixes: works inline legacy */
+body.atelier main .hero h2{background:none!important;-webkit-background-clip:initial!important;background-clip:initial!important}
+body.atelier .hero::before{content:none!important;display:none!important}
+body.atelier.atelier-works .hero{background:transparent!important;border:0!important;box-shadow:none!important;border-radius:0!important}
+body.atelier.atelier-works .hero h2{color:#fff!important;-webkit-text-fill-color:#fff!important;background:none!important}
+body.atelier.atelier-works .hero h2 em{color:var(--cy)!important;-webkit-text-fill-color:var(--cy)!important}
