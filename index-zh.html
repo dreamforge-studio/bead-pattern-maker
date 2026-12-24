@@ -20,13 +20,12 @@
 <meta name="twitter:description" content="把任何照片变成拼豆图纸，附色卡和精确颗数。免费，100% 在浏览器里运行 — 不上传、不注册。">
 <meta name="twitter:image" content="https://dreamforge-studio.github.io/bead-pattern-maker/examples/cat-pattern.png">
 <meta name="twitter:image:alt" content="一张猫咪肖像转成的带颜色编号的 Perler 拼豆图纸">
-<meta name="theme-color" content="#14663c">
+<meta name="theme-color" content="#06070d">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
-<link rel="stylesheet" href="styles.css?v=20261224c">
-<link rel="stylesheet" href="ink.css?v=20261224c">
-<link rel="stylesheet" href="cyber.css?v=20261224c">
+<link rel="stylesheet" href="styles.css?v=20261224d">
+<link rel="stylesheet" href="immersive.css?v=20261224d">
 <link rel="alternate" hreflang="en" href="https://dreamforge-studio.github.io/bead-pattern-maker/index.html">
 <link rel="alternate" hreflang="zh-CN" href="https://dreamforge-studio.github.io/bead-pattern-maker/index-zh.html">
 <link rel="alternate" hreflang="ja" href="https://dreamforge-studio.github.io/bead-pattern-maker/index-ja.html">
@@ -42,7 +41,7 @@
   gtag('config', 'G-WRM6XSKREX');
 </script>
 </head>
-<body class="atelier atelier-home">
+<body class="atelier atelier-home spatial">
 <header class="topbar">
   <div class="brand">
     <img src="icons/icon-192.png" alt="" width="40" height="40">
@@ -64,10 +63,10 @@
 </header>
 
 <main>
-  <section class="card hero" id="hero"><div class="seal-stamp" aria-hidden="true">造梦</div><svg class="ink-mountains" viewBox="0 0 1440 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><defs><filter id="inkbleed" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.012 0.09" numOctaves="3" seed="7" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="26"/></filter><filter id="inksoft"><feGaussianBlur stdDeviation="6"/></filter><linearGradient id="inkfade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b2b26" stop-opacity="0"/><stop offset="1" stop-color="#2b2b26" stop-opacity=".55"/></linearGradient></defs><g filter="url(#inkbleed)"><path d="M-40 420 L120 300 Q260 210 380 268 Q500 150 640 226 Q780 120 920 208 Q1060 140 1190 232 Q1330 180 1480 260 L1480 420 Z" fill="#43584c" opacity=".16"/><path d="M-40 420 L180 336 Q330 248 470 312 Q620 216 760 300 Q900 228 1040 316 Q1200 252 1480 340 L1480 420 Z" fill="#2e3d34" opacity=".24"/><path d="M-40 420 L260 372 Q430 300 590 360 Q760 292 920 362 Q1100 310 1480 386 L1480 420 Z" fill="url(#inkfade)" opacity=".8"/></g><g filter="url(#inksoft)" fill="#f7f3e8"><ellipse cx="360" cy="318" rx="420" ry="26" opacity=".55"/><ellipse cx="1020" cy="272" rx="480" ry="30" opacity=".5"/><ellipse cx="700" cy="368" rx="560" ry="24" opacity=".45"/></g><g stroke="#2b2b26" stroke-width="2.4" fill="none" stroke-linecap="round" opacity=".55"><path d="M1018 118 q10-9 20 0 q10-9 20 0"/><path d="M1086 146 q8-7 16 0 q8-7 16 0"/><path d="M958 158 q7-6 14 0 q7-6 14 0"/></g></svg><div class="hero-ghost" aria-hidden="true">造梦工场</div><div class="hero-inner"><div class="ink-rail" aria-hidden="true">造梦工场</div><div class="hero-copy">
+  <section class="card hero" id="hero"><div class="hero-inner"><div class="hero-copy">
     <p class="eyebrow2">造梦工场</p>
     <h2 class="hero-title">照片变图纸，<br><em>照着就能拼</em></h2>
-    <p class="hero-sub">这张不是效果图，是这个工具刚算出来的：<strong>40 × 40、21 种颜色、共 1600 颗</strong>，每种颜色要买多少颗都列好了。拖动滑块能对比原图。</p>
+    <p class="hero-sub">这张不是效果图，是这个工具刚算出来的：<strong>40 × 40、21 种颜色、共 1600 颗</strong>，每种颜色要买多少颗都列好了。拖动滑块能对比原图。</p><div class="rhythm" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
     </div><div class="hero-stage"><div class="compare" id="heroCompare">
       <img class="cmp-base" src="examples/cat-pattern.png" alt="由猫咪照片生成的拼豆图纸">
       <img class="cmp-top" id="cmpTop" src="examples/cat-original.png" alt="原图：卡通猫脸">
@@ -468,7 +467,7 @@
     </details>
   </section>
 <div class="visit-band"><span class="vb-label">网站访问</span><span class="vb-num" id="visitCount">…</span><span class="vb-note">2026-12-24 起实时计数 · 历史数据在 Google Analytics</span></div>
-<script src="counter.js?v=20261224c"></script>
+<script src="counter.js?v=20261224d"></script>
 </main>
 
 <footer>
@@ -525,6 +524,6 @@
 })();
 </script>
 <script>(function(){var els=document.querySelectorAll('.reveal');if(!('IntersectionObserver' in window)||!els.length){return;}var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('rv-in');io.unobserve(e.target);}});},{threshold:.1});els.forEach(function(el){el.classList.add('rv-init');io.observe(el);});})();</script>
-<script src="ink-enter.js?v=20261224c"></script>
+<script src="immersive.js?v=20261224d"></script>
 </body>
 </html>
