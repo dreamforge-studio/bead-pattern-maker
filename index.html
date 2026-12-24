@@ -47,11 +47,11 @@
     <img src="icons/icon-192.png" alt="" width="40" height="40">
     <div>
       <h1>Bead Pattern Maker</h1>
-      <p>Turn any photo into a Perler / Hama bead pattern — free, right in your browser.</p>
+      <p>Photo to bead pattern · free · runs in your browser</p>
     </div>
   </div>
   <nav class="site-nav"><a href="works.html">Works</a><a href="studio.html">Studio</a><a href="store.html">Store</a><a class="nav-cta" href="#pricing">Pricing</a></nav>
-  <p class="privacy">🔒 Your photo never leaves your device. Everything runs locally.</p>
+  <p class="privacy">Your photo is never uploaded. It is processed in your browser.</p>
   <select class="lang-select" id="langSelect" aria-label="Language / 语言 / 言語 / 언어 / Langue" title="Language">
       <option value="index.html" selected>English</option>
       <option value="index-zh.html">中文（简体）</option>
@@ -63,11 +63,10 @@
 </header>
 
 <main>
-  <section class="card hero" id="hero"><div class="seal-stamp" aria-hidden="true">造梦</div><svg class="ink-mountains" viewBox="0 0 1440 150" preserveAspectRatio="none" aria-hidden="true"><path d="M0 150 L0 96 L180 52 L330 92 L520 34 L700 88 L880 44 L1060 96 L1240 58 L1440 104 L1440 150 Z" fill="rgba(49,89,75,.20)"/><path d="M0 150 L0 122 L220 78 L430 118 L640 66 L860 116 L1080 80 L1290 122 L1440 92 L1440 150 Z" fill="rgba(26,26,24,.34)"/><path d="M0 150 L0 140 L300 108 L620 140 L940 104 L1220 138 L1440 118 L1440 150 Z" fill="rgba(18,18,14,.72)"/></svg><div class="hero-ghost" aria-hidden="true">DREAMFORGE</div><div class="hero-inner"><div class="ink-rail" aria-hidden="true">DREAMFORGE <b>·</b> INK EDITION</div><div class="hero-copy">
-    <p class="eyebrow2">Dreamforge Studio · Free Tool</p>
-    <h2 class="hero-title">Your photo,<br>turned into a <em>bead pattern</em><br>you can actually build</h2>
-    <p class="hero-sub">Drag the slider to compare. This is a real pattern made by this tool, not a mockup —
-    <strong>40 × 40 beads · 21 colors · 1,600 beads</strong>, with an exact shopping list to match.</p>
+  <section class="card hero" id="hero"><div class="seal-stamp" aria-hidden="true">造梦</div><svg class="ink-mountains" viewBox="0 0 1440 420" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><defs><filter id="inkbleed" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.012 0.09" numOctaves="3" seed="7" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="26"/></filter><filter id="inksoft"><feGaussianBlur stdDeviation="6"/></filter><linearGradient id="inkfade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b2b26" stop-opacity="0"/><stop offset="1" stop-color="#2b2b26" stop-opacity=".55"/></linearGradient></defs><g filter="url(#inkbleed)"><path d="M-40 420 L120 300 Q260 210 380 268 Q500 150 640 226 Q780 120 920 208 Q1060 140 1190 232 Q1330 180 1480 260 L1480 420 Z" fill="#43584c" opacity=".16"/><path d="M-40 420 L180 336 Q330 248 470 312 Q620 216 760 300 Q900 228 1040 316 Q1200 252 1480 340 L1480 420 Z" fill="#2e3d34" opacity=".24"/><path d="M-40 420 L260 372 Q430 300 590 360 Q760 292 920 362 Q1100 310 1480 386 L1480 420 Z" fill="url(#inkfade)" opacity=".8"/></g><g filter="url(#inksoft)" fill="#f7f3e8"><ellipse cx="360" cy="318" rx="420" ry="26" opacity=".55"/><ellipse cx="1020" cy="272" rx="480" ry="30" opacity=".5"/><ellipse cx="700" cy="368" rx="560" ry="24" opacity=".45"/></g><g stroke="#2b2b26" stroke-width="2.4" fill="none" stroke-linecap="round" opacity=".55"><path d="M1018 118 q10-9 20 0 q10-9 20 0"/><path d="M1086 146 q8-7 16 0 q8-7 16 0"/><path d="M958 158 q7-6 14 0 q7-6 14 0"/></g></svg><div class="hero-ghost" aria-hidden="true">DREAMFORGE</div><div class="hero-inner"><div class="ink-rail" aria-hidden="true">DREAMFORGE</div><div class="hero-copy">
+    <p class="eyebrow2">Xi&rsquo;an · Dreamforge Studio</p>
+    <h2 class="hero-title">A photo in,<br>a <em>pattern you can follow</em> out</h2>
+    <p class="hero-sub">This pattern is not a mockup — this tool just made it: <strong>40 × 40, 21 colors, 1,600 beads</strong>, with a shopping list that says how many of each color to buy. Drag the slider to compare.</p>
     </div><div class="hero-stage"><div class="compare" id="heroCompare">
       <img class="cmp-base" src="examples/cat-pattern.png" alt="Bead pattern generated from the cat photo">
       <img class="cmp-top" id="cmpTop" src="examples/cat-original.png" alt="Original photo: cartoon cat face">
@@ -87,11 +86,11 @@
     </div>
     </div>
     <ul class="trust-strip">
-      <li>✓ No sign-up</li>
-      <li>✓ 100% in your browser — photos are never uploaded</li>
-      <li>✓ Free to start</li>
+      <li>No sign-up</li>
+      <li>Photos are never uploaded</li>
+      <li>Free plan to start</li>
     </ul>
-    <p class="hero-cta"><a href="#step-upload" class="btn btn-primary">Make my pattern ↓</a><a href="works.html" class="btn btn-outline">See studio works</a></p>
+    <p class="hero-cta"><a href="#step-upload" class="btn btn-primary">Try it with a photo</a><a href="works.html" class="btn btn-outline">See our video work</a></p>
     <div class="hero-stats"><div><b>100</b><span>bead colors with codes</span></div><div><b>200</b><span>beads wide maximum</span></div><div><b>0</b><span>photos uploaded, ever</span></div></div>
   </div></section>
   <div class="marquee" aria-hidden="true"><div class="marquee-track"><span>Photo → Pattern ◆ Exact bead counts ◆ 100% in your browser ◆ No sign-up ◆&nbsp;</span><span>Photo → Pattern ◆ Exact bead counts ◆ 100% in your browser ◆ No sign-up ◆&nbsp;</span></div></div>
@@ -169,7 +168,7 @@
   </section>
 
   <section class="card" id="examples">
-    <h2>Examples — real output from this tool</h2>
+    <h2>Real output, not mockups</h2>
     <p>Every pattern below was produced by this generator from the picture next to it.
     What you see is what you get: same colors, same codes, same counts.</p>
 
@@ -181,7 +180,7 @@
           <span class="img-label">Pattern</span></div>
       </div>
       <figcaption>Cat portrait — 40 × 40 beads · 21 colors · 1,600 beads total</figcaption>
-      <p class="example-tip">💡 Pet portraits and faces: use <strong>40 beads wide or more</strong> —
+      <p class="example-tip">Pet portraits and faces: use <strong>40 beads wide or more</strong> —
       eyes, whiskers and fur shading need the extra detail to survive.</p>
     </figure>
 
@@ -193,7 +192,7 @@
           <span class="img-label">Pattern</span></div>
       </div>
       <figcaption>Mountain landscape — 40 × 30 beads · 29 colors · 1,200 beads total</figcaption>
-      <p class="example-tip">💡 Landscapes are detail-heavy. Big shapes — sky, mountains, water —
+      <p class="example-tip">Landscapes are detail-heavy. Big shapes — sky, mountains, water —
       still read well at 40 wide; for photo-like scenery, go wider (Pro or Studio).</p>
     </figure>
 
@@ -205,7 +204,7 @@
           <span class="img-label">Pattern</span></div>
       </div>
       <figcaption>Sunflower — 32 × 43 beads · 25 colors · 1,376 beads total</figcaption>
-      <p class="example-tip">💡 One bold subject on a plain background is the easiest win —
+      <p class="example-tip">One bold subject on a plain background is the easiest win —
       it stays clear even at smaller widths.</p>
     </figure>
 
@@ -217,13 +216,13 @@
           <span class="img-label">Pattern</span></div>
       </div>
       <figcaption>Smiley face — 36 × 36 beads · 30 colors · 1,296 beads total</figcaption>
-      <p class="example-tip">💡 Logos, icons and cartoon art convert cleanly at almost any size —
+      <p class="example-tip">Logos, icons and cartoon art convert cleanly at almost any size —
       flat colors and bold outlines are bead-perfect.</p>
     </figure>
   </section>
 
   <section class="card" id="size-guide">
-    <h2>Size guide — what a width really means</h2>
+    <h2>How big should it be?</h2>
     <p>The width you set is the number of beads across. Standard midi beads are 5&nbsp;mm each,
     so the finished size is easy to work out before you start:</p>
     <div class="table-wrap">
@@ -249,13 +248,13 @@
     <p class="hint">* Width across; the height follows your photo's proportions.
     † For a square, fully filled pattern — your exact count appears in the shopping list
     under every pattern you make.</p>
-    <p class="example-tip">💡 Rule of thumb: the smaller the pattern, the bolder your photo
+    <p class="example-tip">Rule of thumb: the smaller the pattern, the bolder your photo
     needs to be — one big subject and strong contrast. A busy photo that looks great at
     100 beads wide will turn to mush at 20.</p>
   </section>
 
   <section class="card" id="guide">
-    <h2>Step-by-step guide — from photo to finished piece</h2>
+    <h2>From photo to finished piece</h2>
     <p>New to fuse beads? Follow these five steps and you can't go wrong.</p>
 
     <div class="guide-step">
@@ -331,7 +330,7 @@
   </section>
 
   <section class="card" id="features">
-    <h2>What it does</h2>
+    <h2>What this tool does</h2>
     <p>Bead Pattern Maker converts any picture into a ready-to-build fuse bead pattern —
     the same kind of chart you would follow on a pegboard, generated in seconds.</p>
     <ul class="feature-list">
@@ -548,5 +547,6 @@
 })();
 </script>
 <script>(function(){var els=document.querySelectorAll('.reveal');if(!('IntersectionObserver' in window)||!els.length){return;}var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('rv-in');io.unobserve(e.target);}});},{threshold:.1});els.forEach(function(el){el.classList.add('rv-init');io.observe(el);});})();</script>
+<script src="ink-enter.js"></script>
 </body>
 </html>

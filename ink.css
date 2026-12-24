@@ -222,3 +222,143 @@ body.atelier .trust-strip li{color:var(--ink)!important;background:rgba(250,245,
 body.atelier .work,body.atelier .work-media,body.atelier .work .thumb{border-radius:2px!important}
 body.atelier.atelier-works .hero .seal-stamp{top:auto;bottom:166px;right:38px}
 body.atelier .hero-stats b{color:var(--seal2)!important}
+
+/* ===== 真水墨 v3 2026-12-24：宣纸留白 / 墨晕 / 飞白 / 山水 / 进入感 ===== */
+:root{--paper:#f7f2e4;--paper2:#fbf7ec;--ink:#23231f;--ink2:#57534a;--seal:#a63a2c;--line:rgba(35,35,31,.22);--line-soft:rgba(35,35,31,.12)}
+body.atelier{background:#f5efe0;color:var(--ink);font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
+ background-image:radial-gradient(1100px 620px at 88% -10%,rgba(255,252,240,.9),transparent 60%),radial-gradient(900px 700px at -12% 34%,rgba(214,198,158,.28),transparent 62%),radial-gradient(760px 520px at 104% 78%,rgba(176,164,128,.18),transparent 60%),linear-gradient(174deg,#f8f3e6,#f1e9d4 58%,#ece0c6)}
+body.atelier::before{content:"";position:fixed;inset:0;z-index:1;pointer-events:none;opacity:.34;mix-blend-mode:multiply;
+ background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='p'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' seed='11'/%3E%3CfeColorMatrix values='0 0 0 0 0.45 0 0 0 0 0.38 0 0 0 0 0.24 0 0 0 0.16 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23p)'/%3E%3C/svg%3E")}
+body.atelier main,body.atelier footer{position:relative;z-index:2}
+body.atelier .hero-ghost,body.atelier .marquee,body.atelier .bead-strip,body.atelier .seal-stamp{display:none!important}
+/* topbar: thin, quiet */
+body.atelier .topbar{background:rgba(248,243,230,.88);border-bottom:1px solid var(--line);box-shadow:none;backdrop-filter:blur(10px)}
+body.atelier .brand img{border:1px solid var(--line);outline:none;border-radius:6px}
+body.atelier .brand h1{font-family:"STKaiti","KaiTi","Songti SC",serif;font-size:1.25rem;letter-spacing:.02em}
+body.atelier .brand p{letter-spacing:0;color:var(--ink2)}
+body.atelier .site-nav a{letter-spacing:.06em;font-weight:600;border-left:0}
+body.atelier .site-nav a.nav-cta{background:var(--ink);color:#f8f3e6;border-radius:255px 14px 225px 14px/14px 225px 14px 255px;box-shadow:none;transform:none;padding:9px 20px}
+body.atelier .lang-select{border-color:var(--line);border-radius:999px;background:transparent}
+/* hero: 留白 */
+body.atelier .hero{background:transparent;min-height:92vh}
+body.atelier .hero-inner{max-width:1240px;padding:clamp(64px,11vh,120px) clamp(22px,5vw,64px) 300px;grid-template-columns:52px 1fr .86fr;gap:clamp(26px,4.5vw,64px);align-items:start}
+body.atelier .ink-rail{font-size:1.28rem;letter-spacing:.62em;color:rgba(35,35,31,.72);border:0;background:none;padding:6px 0}
+body.atelier .ink-mountains{height:min(46vh,430px);bottom:0;z-index:1}
+body.atelier .eyebrow2{letter-spacing:.18em;color:var(--seal);font-size:.92rem;font-weight:600}
+body.atelier .eyebrow2::before{width:54px;height:7px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 14'%3E%3Cpath d='M2 9 Q34 2 66 7 T118 5 L116 9 Q70 13 30 11 T3 12 Z' fill='%23a63a2c'/%3E%3C/svg%3E") center/100% 100% no-repeat;border-radius:0}
+body.atelier .hero-title,body.atelier .atelier-works .hero h2{font-family:"STKaiti","KaiTi","Songti SC",serif;font-size:clamp(2.7rem,5.2vw,4.6rem);line-height:1.28;letter-spacing:.02em;font-weight:600;color:#1e1e1a;text-shadow:0 0 1px rgba(35,35,31,.35),2px 3px 14px rgba(35,35,31,.14)}
+body.atelier .hero-title em,body.atelier .hero h2 em{color:inherit;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 18' preserveAspectRatio='none'%3E%3Cpath d='M3 12 Q60 4 122 9 T237 7 L234 13 Q150 17 70 15 T4 16 Z' fill='%23a63a2c' fill-opacity='.5'/%3E%3C/svg%3E") 0 96%/100% .32em no-repeat;padding-bottom:.08em}
+body.atelier .hero-sub,body.atelier .hero .lead{font-size:1.06rem;line-height:1.95;color:var(--ink2);max-width:520px}
+body.atelier .trust-strip{gap:0;margin:6px 0 30px}
+body.atelier .trust-strip li{border:0;background:none;box-shadow:none!important;padding:4px 0;color:var(--ink2);font-size:.94rem}
+body.atelier .trust-strip li+li::before{content:"·";margin:0 12px;color:var(--seal)}
+body.atelier .btn{border-radius:255px 14px 225px 14px/14px 225px 14px 255px;box-shadow:none;border:1px solid var(--ink);padding:13px 28px;letter-spacing:.04em;font-weight:600;transition:background .2s,color .2s}
+body.atelier .btn:hover{transform:none;box-shadow:none;background:var(--ink);color:#f8f3e6}
+body.atelier .btn-primary{background:var(--ink);color:#f8f3e6}
+body.atelier .btn-primary:hover{background:var(--seal);border-color:var(--seal)}
+body.atelier .btn-outline{background:transparent}
+body.atelier .hero-stage{padding:0;transform:rotate(-.7deg) translateY(18px)}
+body.atelier .hero-stage::before,body.atelier .hero-stage::after{display:none}
+body.atelier .compare{outline:12px solid #fdfaf0;outline-offset:-1px;border:1px solid rgba(35,35,31,.35);box-shadow:0 34px 60px -38px rgba(35,35,31,.55),8px 10px 0 rgba(35,35,31,.05)}
+body.atelier .cmp-label{letter-spacing:.2em;background:rgba(35,35,31,.82)}
+body.atelier .cmp-label-r{background:rgba(166,58,44,.9)}
+body.atelier .cmp-grip{border-radius:50%;transform:translate(-50%,-50%);width:38px;height:38px;font-size:.9rem}
+body.atelier .hero-stats{border:0;background:none;margin-top:54px;max-width:640px}
+body.atelier .hero-stats div{border-left:0;padding:0 26px 0 0}
+body.atelier .hero-stats b{font-size:1.9rem;color:var(--ink)!important;font-family:"STKaiti","KaiTi",serif}
+body.atelier .hero-stats span{color:var(--ink2)}
+/* sections: no template cards */
+body.atelier .card{background:rgba(251,247,236,.55);border:0;outline:none;box-shadow:none;border-top:1px solid var(--line);margin:90px auto;padding:70px clamp(10px,3vw,40px);max-width:1120px}
+body.atelier .card>h2{font-size:clamp(1.9rem,3.2vw,2.6rem);padding-left:0;letter-spacing:.03em}
+body.atelier .card>h2::before{display:none}
+body.atelier .card>h2::after{left:2px;bottom:-16px;width:150px;height:10px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 240 18' preserveAspectRatio='none'%3E%3Cpath d='M3 11 Q70 3 130 8 T237 6 L233 12 Q140 16 64 14 T4 15 Z' fill='%2323231f' fill-opacity='.72'/%3E%3C/svg%3E") center/100% 100% no-repeat;opacity:1;border-radius:0}
+body.atelier .spec-strip{background:none;border:0;outline:none;border-top:1px solid var(--line);border-bottom:1px solid var(--line-soft)}
+body.atelier .spec{text-align:left;padding:30px 22px}
+body.atelier .spec-num{font-size:2.4rem}
+body.atelier #step-upload{background:linear-gradient(168deg,#26261f,#171713);border-radius:4px;padding:64px clamp(24px,5vw,64px)}
+body.atelier .step{background:transparent;border:1.5px solid rgba(248,243,230,.8);border-radius:50%;transform:none;box-shadow:none;width:42px;height:42px;font-size:1.15rem}
+body.atelier .example{background:#fdfaf0;border:1px solid var(--line-soft);box-shadow:0 22px 40px -32px rgba(35,35,31,.5);padding:14px}
+body.atelier .example:nth-child(odd){transform:rotate(-.35deg)}
+body.atelier .example:nth-child(even){transform:rotate(.3deg) translateY(14px)}
+body.atelier .guide-step img{outline:10px solid #fdfaf0;box-shadow:0 24px 44px -34px rgba(35,35,31,.55);border-color:var(--line)}
+body.atelier .feature-list li::before{content:"—";background:none;color:var(--seal);transform:none;width:auto;height:auto;top:20px;font-weight:700}
+body.atelier .how-steps li{background:rgba(251,247,236,.6);border:0;border-top:2px solid var(--ink);box-shadow:none;padding:26px 6px}
+body.atelier #pricing{background:linear-gradient(172deg,#24241e,#141410);margin-top:90px}
+body.atelier .price-card{outline:none;border:1px solid rgba(35,35,31,.25);background:#fbf7ec}
+body.atelier .price-card.popular{transform:none;box-shadow:0 30px 50px -34px rgba(0,0,0,.7);background:#fffaf0}
+body.atelier .price-card .badge{transform:none;border-radius:3px;box-shadow:none;letter-spacing:.08em}
+body.atelier .price-card .price{color:var(--ink)}
+/* works */
+body.atelier .works-layout{padding-top:30px}
+body.atelier .works-rail{background:none;border:0;outline:none;border-top:2px solid var(--ink);padding:22px 0}
+body.atelier .works-rail .rail-title{writing-mode:horizontal-tb;letter-spacing:.3em;border:0;padding:0;max-height:none;font-size:1rem;color:var(--ink2)}
+body.atelier .chip{letter-spacing:.04em;font-weight:500}
+body.atelier .chip[aria-pressed="true"]{background:transparent;color:var(--seal);font-weight:700}
+body.atelier .work{background:#fdfaf0;border:1px solid var(--line-soft);box-shadow:0 26px 46px -38px rgba(35,35,31,.55);padding:14px 14px 18px}
+body.atelier .work:nth-child(3n+2){transform:translateY(22px) rotate(.25deg)}
+body.atelier .work:nth-child(3n){transform:rotate(-.25deg)}
+body.atelier .work .body::before{font-family:ui-monospace,Menlo,monospace;font-size:.82rem;color:rgba(35,35,31,.45);letter-spacing:.1em}
+body.atelier .work h3{font-size:1.32rem}
+body.atelier .tag{background:none;color:var(--seal);padding:0;transform:none;letter-spacing:.14em;font-size:.8rem}
+body.atelier .work .spec{color:var(--ink2);letter-spacing:.06em;font-family:ui-monospace,Menlo,monospace;font-size:.8rem}
+body.atelier .cta-band{background:linear-gradient(170deg,#24241e,#141410);outline:none;border:0;border-radius:4px}
+body.atelier footer{background:#171713;border-top:0}
+body.atelier .visit-band .vb-label{writing-mode:horizontal-tb;border:0;letter-spacing:.2em;max-height:none;padding:0}
+body.atelier .visit-band .vb-num{font-size:2.2rem}
+/* ===== 进入感：墨晕揭开 / 点击扩散 / 作品水墨场景 ===== */
+.ink-veil{position:fixed;inset:0;z-index:200;pointer-events:none;background:#f5efe0;display:grid;place-items:center;clip-path:circle(150% at 50% 46%);transition:clip-path 1.15s cubic-bezier(.6,0,.2,1),opacity .5s}
+.ink-veil svg{position:absolute;inset:auto 0 0 0;width:100%;height:52vh}
+.ink-veil .veil-word{font-family:"STKaiti","KaiTi","Songti SC",serif;font-size:clamp(2rem,5vw,3.4rem);letter-spacing:.5em;text-indent:.5em;color:#23231f;opacity:.85;text-shadow:2px 3px 16px rgba(35,35,31,.25)}
+.ink-veil .veil-seal{margin-top:22px;width:46px;height:46px;background:#a63a2c;color:#fdf6e9;display:grid;place-items:center;font-family:"STKaiti","KaiTi",serif;font-size:.95rem;line-height:1.1;text-align:center;border-radius:4px;transform:rotate(3deg)}
+.ink-veil.lift{clip-path:circle(0% at 50% 46%)}
+.ink-veil.spread{pointer-events:auto;background:radial-gradient(circle at var(--x,50%) var(--y,50%),#2a2a24 0,#23231f 55%,#171713 100%);clip-path:circle(0% at var(--x,50%) var(--y,50%));transition:clip-path .68s cubic-bezier(.55,0,.25,1)}
+.ink-veil.spread.go{clip-path:circle(150% at var(--x,50%) var(--y,50%))}
+.ink-veil.spread .veil-word,.ink-veil.spread .veil-seal{display:none}
+body.ink-in main{animation:inkRise 1.1s cubic-bezier(.2,.7,.2,1) both}
+@keyframes inkRise{from{opacity:0;transform:translateY(26px);filter:blur(6px)}to{opacity:1;transform:none;filter:none}}
+.work-open{position:absolute;inset:0;z-index:3;background:transparent;border:0;cursor:pointer;display:grid;place-items:end start;padding:16px}
+.work-open span{font-family:"STKaiti","KaiTi",serif;letter-spacing:.3em;font-size:.92rem;color:#fdf6e9;background:rgba(23,23,19,.55);padding:7px 14px 7px 17px;border-radius:255px 12px 225px 12px/12px 225px 12px 255px;opacity:0;transition:opacity .25s}
+.work:hover .work-open span,.work-open:focus-visible span{opacity:1}
+body.atelier .work-media,body.atelier .work .thumb{position:relative}
+.ink-scene{position:fixed;inset:0;z-index:180;display:none}
+.ink-scene.open{display:block}
+.ink-scene .scene-bg{position:absolute;inset:0;background:radial-gradient(1000px 620px at 50% 8%,#3a3a32,#1b1b16 62%,#12120e);animation:sceneIn .55s ease both}
+.ink-scene .scene-bg svg{position:absolute;inset:auto 0 0 0;width:100%;height:46vh;opacity:.9}
+.ink-scene .scene-mist{position:absolute;left:-10%;right:-10%;height:120px;background:radial-gradient(50% 100% at 50% 50%,rgba(247,242,228,.34),transparent 70%);filter:blur(14px);animation:mistDrift 9s ease-in-out infinite alternate}
+@keyframes mistDrift{from{transform:translateX(-2.5%)}to{transform:translateX(2.5%)}}
+@keyframes sceneIn{from{opacity:0}to{opacity:1}}
+.ink-scene .scene-box{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;padding:34px 20px;animation:inkRise .8s cubic-bezier(.2,.7,.2,1) both}
+.ink-scene .scene-frame{background:#fdfaf0;padding:14px 14px 10px;box-shadow:0 50px 90px -40px rgba(0,0,0,.85);transform:rotate(-.4deg);max-width:min(920px,94vw)}
+.ink-scene video,.ink-scene .scene-frame img{display:block;max-width:100%;max-height:62vh;width:auto;margin:0 auto;background:#111}
+.ink-scene .scene-cap{color:#f1e9d4;text-align:center;max-width:760px}
+.ink-scene .scene-cap h3{font-family:"STKaiti","KaiTi","Songti SC",serif;font-size:clamp(1.5rem,3.4vw,2.3rem);margin:0 0 8px;letter-spacing:.04em;font-weight:600}
+.ink-scene .scene-cap p{margin:0;color:rgba(241,233,212,.78);line-height:1.8}
+.ink-scene .scene-spec{font-family:ui-monospace,Menlo,monospace;font-size:.8rem;letter-spacing:.12em;color:rgba(241,233,212,.55);margin-top:10px}
+.ink-scene .scene-close{position:absolute;top:20px;right:22px;z-index:3;width:48px;height:48px;border-radius:50%;border:1px solid rgba(241,233,212,.5);background:rgba(23,23,19,.4);color:#f1e9d4;font-size:1.25rem;cursor:pointer}
+.ink-scene .scene-rail{position:absolute;left:26px;top:50%;transform:translateY(-50%);writing-mode:vertical-rl;font-family:"STKaiti","KaiTi",serif;letter-spacing:.6em;color:rgba(241,233,212,.5);z-index:2}
+@media(max-width:680px){body.atelier .hero-inner{padding-bottom:230px}body.atelier .hero-stage{transform:rotate(-.5deg)}body.atelier .work:nth-child(n){transform:none}.ink-scene .scene-rail{display:none}}
+@media(prefers-reduced-motion:reduce){.ink-veil{display:none}body.ink-in main,.ink-scene .scene-box{animation:none}.ink-scene .scene-mist{animation:none}}
+/* v3.1 fixes from screenshot review */
+body.atelier .topbar{border-bottom:1px solid var(--line)!important;box-shadow:none!important}
+body.atelier .btn,body.atelier .site-nav a.nav-cta{border-radius:18px 4px 16px 5px/5px 16px 4px 18px}
+body.atelier .hero{min-height:0}
+body.atelier .hero-inner{padding-top:clamp(44px,7vh,76px);padding-bottom:250px}
+body.atelier.atelier-home .hero-stage{max-width:520px;justify-self:end;width:100%}
+body.atelier .hero-stats{margin-top:34px}
+body.atelier.atelier-works .hero h2 em{color:inherit!important;-webkit-text-fill-color:currentColor!important}
+.ink-scene .scene-bg svg{filter:brightness(2.6) sepia(.35);opacity:.5}
+.ink-scene .scene-mist{background:radial-gradient(50% 100% at 50% 50%,rgba(247,242,228,.16),transparent 70%)}
+@media(max-width:680px){body.atelier .hero-inner{padding-bottom:210px}}
+/* v3.2 mobile + first-screen mountains */
+body.atelier.atelier-home .hero-stage{max-width:462px}
+body.atelier .hero-inner{padding-bottom:205px}
+body.atelier .hero-title{font-size:clamp(2.6rem,4.6vw,4.15rem)}
+@media(max-width:980px){body.atelier .hero-inner{grid-template-columns:44px 1fr}body.atelier .hero-stage{grid-column:2}body.atelier .hero-inner>.trust-strip,body.atelier .hero-inner>.hero-cta,body.atelier .hero-inner>.hero-stats{grid-column:2}}
+@media(max-width:680px){
+ body.atelier .hero-inner{grid-template-columns:1fr;padding:40px 22px 190px;gap:26px}
+ body.atelier .ink-rail{writing-mode:horizontal-tb;letter-spacing:.5em;font-size:1.05rem;padding:0}
+ body.atelier .hero-stage,body.atelier .hero-inner>.trust-strip,body.atelier .hero-inner>.hero-cta,body.atelier .hero-inner>.hero-stats{grid-column:1}
+ body.atelier .eyebrow2{white-space:nowrap}
+ body.atelier .hero-title{font-size:2.55rem}
+ body.atelier .hero-stats div{padding-right:16px}
+}
