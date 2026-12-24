@@ -1,0 +1,224 @@
+/* Dreamforge Guoch-ink edition 2026-12-24 — EN/ZH home + works.
+   Structural change vs black-gold atelier: rice-paper light hero, vertical
+   calligraphy rail, red seal stamps, scroll-mounted compare frame, ink
+   mountain layers, mounted-painting work cards, double-line section frames. */
+:root{--ink:#1a1a18;--ink2:#3d3a33;--paper:#f3ecdc;--paper2:#faf5e9;--seal:#b03a2e;--seal2:#8f2b21;--jade:#31594b;--gold:#a8842c;--line:rgba(26,26,24,.28);--line-soft:rgba(26,26,24,.14)}
+body.atelier{background:var(--paper);color:var(--ink);font-family:"Songti SC","STSong","SimSun",Georgia,serif;margin:0;
+ background-image:radial-gradient(rgba(26,26,24,.055) 1px,transparent 1.4px),radial-gradient(rgba(176,58,46,.04) 1px,transparent 1.4px);
+ background-size:22px 22px,34px 34px;background-position:0 0,11px 17px}
+body.atelier main{max-width:none;margin:0;padding:0}
+body.atelier a{color:inherit}
+body.atelier .card{background:var(--paper2);border:1px solid var(--line);outline:4px double var(--line-soft);outline-offset:-12px;box-shadow:0 24px 50px -34px rgba(26,26,24,.55);border-radius:2px;max-width:1180px;margin:64px auto;padding:64px clamp(24px,5vw,72px);position:relative}
+body.atelier .card>h2{font-family:"STKaiti","KaiTi","Songti SC",serif;font-size:clamp(2rem,3.8vw,3.1rem);line-height:1.15;letter-spacing:.04em;margin:0 0 28px;padding-left:26px;position:relative}
+body.atelier .card>h2::before{content:"";position:absolute;left:0;top:6px;bottom:6px;width:7px;background:linear-gradient(var(--seal),var(--seal2));border-radius:2px}
+body.atelier .card>h2::after{content:"";position:absolute;left:26px;bottom:-14px;width:120px;height:3px;background:linear-gradient(90deg,var(--ink),transparent);border-radius:3px;opacity:.75}
+/* ---- top bar: rice-paper masthead, brush edge ---- */
+body.atelier .topbar{position:sticky;top:0;z-index:60;background:rgba(243,236,220,.94);color:var(--ink);display:flex;align-items:center;gap:26px;padding:13px clamp(18px,4vw,48px);border-bottom:3px solid var(--ink);box-shadow:0 3px 0 rgba(176,58,46,.85),0 14px 30px -22px rgba(26,26,24,.7);backdrop-filter:blur(8px)}
+body.atelier .brand{display:flex;gap:14px;align-items:center;min-width:0}
+body.atelier .brand img{width:44px;height:44px;border-radius:4px;border:2px solid var(--ink);outline:1px solid var(--line);outline-offset:3px}
+body.atelier .brand h1{font-family:"STKaiti","KaiTi","Songti SC",serif;font-size:1.4rem;letter-spacing:.06em;margin:0;white-space:nowrap}
+body.atelier .brand p{margin:2px 0 0;font-size:.8rem;letter-spacing:.08em;color:var(--ink2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:340px}
+body.atelier .site-nav{display:flex;gap:2px;margin-left:auto;align-items:center}
+body.atelier .site-nav a{text-decoration:none;font-size:1rem;font-weight:700;letter-spacing:.14em;padding:9px 16px;border-left:1px solid var(--line-soft)}
+body.atelier .site-nav a:hover{color:var(--seal)}
+body.atelier .site-nav a.nav-cta{background:var(--seal);color:#fdf6e9;border:0;border-radius:3px;box-shadow:2px 3px 0 rgba(26,26,24,.8);transform:rotate(-1deg)}
+body.atelier .site-nav a.nav-cta:hover{background:var(--seal2);color:#fff}
+body.atelier .privacy{display:none}
+body.atelier .lang-select{background:var(--paper2);color:var(--ink);border:1px solid var(--ink);border-radius:3px;padding:8px 10px;font:inherit}
+/* ---- hero: light rice paper, vertical rail + scroll frame + ink mountains ---- */
+body.atelier .hero{max-width:none;margin:0;padding:0;color:var(--ink);overflow:hidden;position:relative;
+ background:radial-gradient(760px 420px at 92% -6%,rgba(176,58,46,.10),transparent 62%),radial-gradient(900px 560px at -8% 108%,rgba(49,89,75,.16),transparent 60%),linear-gradient(168deg,#f7f0de,#efe5cd 62%,#e9dcbd)}
+body.atelier .hero-inner{max-width:1320px;margin:0 auto;padding:clamp(52px,8vh,92px) clamp(22px,5vw,64px) 118px;display:grid;grid-template-columns:64px 1.05fr .9fr;gap:clamp(24px,4vw,58px);align-items:center;position:relative;z-index:2}
+body.atelier .ink-rail{writing-mode:vertical-rl;font-family:"STKaiti","KaiTi","Songti SC",serif;font-size:1.55rem;letter-spacing:.5em;color:var(--ink);border-right:1px solid var(--line);border-left:1px solid var(--line-soft);padding:22px 12px;align-self:stretch;display:flex;align-items:center;justify-content:center;background:linear-gradient(rgba(250,245,233,.65),rgba(250,245,233,0))}
+body.atelier .ink-rail b{color:var(--seal);font-weight:700}
+body.atelier .hero-ghost{position:absolute;right:2%;top:-6%;font-family:"STKaiti","KaiTi",serif;font-weight:700;font-size:clamp(9rem,24vw,21rem);line-height:1;color:rgba(26,26,24,.055);pointer-events:none;white-space:nowrap;z-index:0}
+body.atelier .ink-mountains{position:absolute;left:0;right:0;bottom:-4px;width:100%;height:150px;z-index:1;pointer-events:none}
+body.atelier .seal-stamp{position:absolute;z-index:3;width:74px;height:74px;background:var(--seal);color:#fdf6e9;font-family:"STKaiti","KaiTi",serif;font-size:1.5rem;line-height:1.15;display:grid;place-items:center;text-align:center;border-radius:5px;transform:rotate(4deg);box-shadow:3px 4px 0 rgba(26,26,24,.35),inset 0 0 0 2px rgba(253,246,233,.55);letter-spacing:.08em}
+body.atelier .hero .seal-stamp{right:clamp(20px,5vw,70px);top:34px}
+body.atelier .eyebrow2{font-size:.86rem;letter-spacing:.42em;color:var(--seal2);margin:0 0 22px;display:flex;align-items:center;gap:14px;font-weight:700}
+body.atelier .eyebrow2::before{content:"";width:46px;height:3px;background:var(--seal);border-radius:2px}
+body.atelier .hero-title,body.atelier .atelier-works .hero h2{font-family:"STKaiti","KaiTi","Songti SC",serif;font-size:clamp(3rem,6.4vw,5.8rem);line-height:1.12;letter-spacing:.03em;font-weight:700;margin:0 0 26px;text-align:left;background:none;-webkit-text-fill-color:currentColor;color:var(--ink)}
+body.atelier .hero-title em,body.atelier .hero h2 em{font-style:normal;color:var(--seal);position:relative}
+body.atelier .hero-sub,body.atelier .hero .lead{color:var(--ink2);font-size:1.13rem;line-height:1.85;max-width:560px;margin:0 0 30px;text-align:left}
+body.atelier .hero-sub strong{color:var(--ink)}
+body.atelier .trust-strip{list-style:none;display:flex;flex-wrap:wrap;gap:10px;padding:0;margin:0 0 34px}
+body.atelier .trust-strip li{border:1px solid var(--ink);background:rgba(250,245,233,.7);border-radius:3px;padding:8px 15px;font-size:.9rem;box-shadow:2px 2px 0 rgba(26,26,24,.75)}
+body.atelier .hero-cta{margin:0;display:flex;gap:14px;flex-wrap:wrap}
+body.atelier .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:3px;padding:15px 30px;font-weight:750;letter-spacing:.08em;text-decoration:none;border:1.5px solid var(--ink);background:var(--paper2);color:var(--ink);cursor:pointer;font:inherit;box-shadow:3px 3px 0 rgba(26,26,24,.85)}
+body.atelier .btn:hover{transform:translate(-1px,-1px);box-shadow:4px 4px 0 rgba(26,26,24,.85)}
+body.atelier .btn-primary{background:var(--seal);border-color:var(--seal2);color:#fdf6e9}
+body.atelier .btn-outline{background:transparent;color:var(--ink)}
+/* compare as hanging scroll （挂轴） */
+body.atelier .hero-stage{position:relative;padding:26px 0}
+body.atelier .hero-stage::before,body.atelier .hero-stage::after{content:"";position:absolute;left:-14px;right:-14px;height:16px;border-radius:9px;background:linear-gradient(180deg,#6d4c2f,#3f2c1a 55%,#241708);box-shadow:0 6px 14px -6px rgba(26,26,24,.7);z-index:5}
+body.atelier .hero-stage::before{top:8px}body.atelier .hero-stage::after{bottom:8px}
+body.atelier .compare{position:relative;aspect-ratio:1/1.02;border-radius:2px;overflow:hidden;border:1px solid var(--ink);outline:10px solid #fdfaf1;outline-offset:-11px;background:#efe7d2;box-shadow:0 40px 70px -34px rgba(26,26,24,.65);width:100%;margin:0}
+body.atelier .compare img{width:100%;height:100%;object-fit:cover;display:block}
+body.atelier .cmp-top{position:absolute;inset:0}
+body.atelier .cmp-label{position:absolute;top:18px;z-index:3;background:var(--ink);color:var(--paper2);padding:5px 12px;border-radius:2px;font-size:.8rem;letter-spacing:.3em}
+body.atelier .cmp-label-l{left:18px}body.atelier .cmp-label-r{right:18px;background:var(--seal)}
+body.atelier .cmp-handle{position:absolute;top:0;bottom:0;left:50%;width:3px;background:var(--seal);z-index:3}
+body.atelier .cmp-grip{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%) rotate(45deg);width:40px;height:40px;background:var(--seal);color:#fdf6e9;display:grid;place-items:center;font-weight:900;border:2px solid #fdfaf1}
+body.atelier .cmp-range{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;z-index:4;margin:0}
+body.atelier .bead-strip{display:flex;gap:8px;margin-top:24px;justify-content:center}
+body.atelier .bead-strip span{width:20px;height:20px;border-radius:50%;border:1px solid rgba(26,26,24,.35);box-shadow:inset -3px -4px 6px rgba(0,0,0,.28),inset 3px 4px 6px rgba(255,255,255,.35)}
+body.atelier .hero-stats{display:grid;grid-template-columns:repeat(3,1fr);border-top:2px solid var(--ink);border-bottom:1px solid var(--line);margin-top:36px;background:rgba(250,245,233,.55)}
+body.atelier .hero-stats div{padding:18px 18px 16px;border-left:1px solid var(--line-soft)}
+body.atelier .hero-stats div:first-child{border-left:0}
+body.atelier .hero-stats b{display:block;font-family:"STKaiti","KaiTi",serif;font-size:2.1rem;color:var(--seal2)}
+body.atelier .hero-stats span{font-size:.86rem;color:var(--ink2);line-height:1.5;display:block;margin-top:4px}
+body.atelier .hero-inner>.trust-strip,body.atelier .hero-inner>.hero-cta{grid-column:2/-1}
+body.atelier .hero-inner>.hero-stats{grid-column:2/-1;max-width:860px}
+/* marquee: ink band, brush edges */
+body.atelier .marquee{background:var(--ink);color:var(--paper);overflow:hidden;position:relative;z-index:2;border-top:3px solid var(--seal);border-bottom:3px solid var(--seal)}
+body.atelier .marquee-track{display:flex;white-space:nowrap;font-family:"STKaiti","KaiTi",serif;font-weight:700;letter-spacing:.34em;font-size:1rem;padding:15px 0;animation:df-marquee 30s linear infinite;width:max-content}
+@keyframes df-marquee{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){body.atelier .marquee-track{animation:none}}
+/* spec band: inscription columns */
+body.atelier .spec-strip{max-width:1180px;margin:56px auto 0;padding:0 28px;display:grid;grid-template-columns:repeat(4,1fr);background:var(--paper2);border:1px solid var(--line);outline:4px double var(--line-soft);outline-offset:-12px}
+body.atelier .spec{padding:30px 22px;background:none;box-shadow:none;text-align:center;border-radius:0;border-left:1px solid var(--line-soft)}
+body.atelier .spec:first-child{border-left:0}
+body.atelier .spec-num{font-family:"STKaiti","KaiTi",serif;font-size:clamp(2.2rem,4vw,3.4rem);display:block;line-height:1;color:var(--ink);background:none;-webkit-text-fill-color:currentColor}
+body.atelier .spec-label{color:var(--ink2);font-size:.92rem;line-height:1.6;display:block;margin-top:10px}
+/* upload: ink panel */
+body.atelier #step-upload{background:linear-gradient(160deg,#23231f,#14140f);color:var(--paper);outline-color:rgba(243,236,220,.25);border-color:#000;margin-top:64px;padding:60px clamp(24px,5vw,68px)}
+body.atelier #step-upload h2{color:#fdf6e9}
+body.atelier #step-upload h2::after{background:linear-gradient(90deg,var(--paper),transparent)}
+body.atelier .step{display:inline-grid;place-items:center;width:46px;height:46px;border-radius:4px;background:var(--seal);color:#fdf6e9;font-family:"STKaiti","KaiTi",serif;font-size:1.3rem;vertical-align:middle;margin-right:14px;transform:rotate(-2deg);box-shadow:inset 0 0 0 2px rgba(253,246,233,.5)}
+body.atelier .dropzone{border:2px dashed rgba(243,236,220,.65);border-radius:2px;padding:64px 24px;text-align:center;background:rgba(243,236,220,.05);cursor:pointer}
+body.atelier .dropzone:hover,body.atelier .dropzone.dragover{background:rgba(176,58,46,.18)}
+body.atelier .dz-big{font-family:"STKaiti","KaiTi",serif;font-size:clamp(1.7rem,3vw,2.5rem);margin:0 0 10px}
+body.atelier .dz-small{color:rgba(243,236,220,.75)}
+body.atelier #step-upload .btn-ghost{background:transparent;color:var(--paper);border-color:rgba(243,236,220,.6);box-shadow:3px 3px 0 rgba(176,58,46,.8);margin:18px 10px 0 0}
+/* editorial sections */
+body.atelier #examples{display:grid;grid-template-columns:1fr 1fr;gap:28px 36px}
+body.atelier #examples>h2,body.atelier #examples>p{grid-column:1/-1}
+body.atelier .example{margin:0;background:#fdfaf1;border:1px solid var(--line);padding:16px;box-shadow:5px 6px 0 rgba(26,26,24,.16)}
+body.atelier .pair-imgs{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+body.atelier .pair-imgs img{width:100%;aspect-ratio:1;object-fit:cover;display:block;border:1px solid var(--line-soft)}
+body.atelier .example figcaption{font-weight:700;margin-top:14px;letter-spacing:.05em}
+body.atelier .example-tip{color:var(--ink2);line-height:1.75}
+body.atelier #size-guide .table-wrap{overflow-x:auto;background:#fdfaf1;border:1px solid var(--line);padding:8px 20px}
+body.atelier table{width:100%;border-collapse:collapse}
+body.atelier th,body.atelier td{padding:15px 12px;border-bottom:1px solid var(--line-soft);text-align:left;vertical-align:top}
+body.atelier .guide-step{display:grid;grid-template-columns:1fr 1fr;gap:38px;align-items:center;padding:36px 0;border-top:1px solid var(--line-soft)}
+body.atelier .guide-step:nth-of-type(even) img{order:-1}
+body.atelier .guide-step img{width:100%;border:1px solid var(--ink);outline:8px solid #fdfaf1;outline-offset:-9px;box-shadow:6px 8px 0 rgba(26,26,24,.18)}
+body.atelier .guide-text h3{font-family:"STKaiti","KaiTi",serif;font-size:1.7rem;margin:0 0 12px}
+body.atelier .guide-text p{line-height:1.85;color:var(--ink2)}
+body.atelier .feature-list{list-style:none;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 46px}
+body.atelier .feature-list li{padding:20px 0 20px 36px;border-top:1px solid var(--line-soft);position:relative;line-height:1.75}
+body.atelier .feature-list li::before{content:"印";position:absolute;left:0;top:22px;width:24px;height:24px;background:var(--seal);color:#fdf6e9;font-size:.78rem;display:grid;place-items:center;border-radius:3px;transform:rotate(-3deg)}
+body.atelier .how-steps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+body.atelier .how-steps li{background:#fdfaf1;border:1px solid var(--line);border-top:6px solid var(--ink);padding:30px;line-height:1.8;box-shadow:5px 6px 0 rgba(26,26,24,.14)}
+body.atelier .how-steps li strong{display:block;font-family:"STKaiti","KaiTi",serif;font-size:1.4rem;margin-bottom:10px}
+/* pricing: ink ground, paper cards */
+body.atelier #pricing{max-width:none;background:linear-gradient(165deg,#22221d,#12120e);color:var(--paper);padding:88px max(28px,calc((100vw - 1180px)/2));margin:64px 0 0;border:0;outline:none}
+body.atelier #pricing>h2{color:#fdf6e9}
+body.atelier #pricing>h2::after{background:linear-gradient(90deg,var(--paper),transparent)}
+body.atelier .pricing-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:36px;align-items:stretch}
+body.atelier .price-card{background:var(--paper2);color:var(--ink);border:1px solid var(--ink);outline:4px double var(--line-soft);outline-offset:-11px;padding:36px;display:flex;flex-direction:column;position:relative}
+body.atelier .price-card.popular{background:#f7ecd2;transform:translateY(-14px);box-shadow:8px 12px 0 rgba(176,58,46,.85)}
+body.atelier .price-card .price{font-family:"STKaiti","KaiTi",serif;font-size:2.7rem;margin:8px 0 18px;color:var(--seal2)}
+body.atelier .price-card ul{line-height:2;padding-left:20px;flex:1}
+body.atelier .price-card .badge{position:absolute;top:-16px;right:22px;background:var(--seal);color:#fdf6e9;padding:7px 14px;border-radius:3px;font-size:.82rem;font-weight:800;letter-spacing:.18em;transform:rotate(2deg);box-shadow:inset 0 0 0 1.5px rgba(253,246,233,.55)}
+body.atelier .license-row{margin-top:38px;border-top:1px solid rgba(243,236,220,.35);padding-top:26px}
+body.atelier .license-controls{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+body.atelier .license-controls input{flex:1;min-width:220px;border-radius:3px;border:1px solid rgba(243,236,220,.6);background:rgba(243,236,220,.07);color:#fff;padding:14px 20px;font:inherit}
+/* faq */
+body.atelier #faq{display:grid;grid-template-columns:1fr 1fr;gap:0 50px}
+body.atelier #faq>h2{grid-column:1/-1}
+body.atelier .faq-item{border-top:1px solid var(--line-soft);padding:20px 2px}
+body.atelier .faq-item summary{font-weight:750;cursor:pointer;font-size:1.04rem}
+body.atelier .faq-item p{color:var(--ink2);line-height:1.85}
+/* works: scroll index rail + mounted paintings */
+body.atelier .works-layout{max-width:1320px;margin:0 auto;padding:58px clamp(20px,4vw,48px) 20px;display:grid;grid-template-columns:248px 1fr;gap:46px;align-items:start}
+body.atelier .works-rail{position:sticky;top:104px;background:var(--paper2);border:1px solid var(--line);outline:4px double var(--line-soft);outline-offset:-11px;padding:28px 24px}
+body.atelier .works-rail .rail-title{writing-mode:vertical-rl;font-family:"STKaiti","KaiTi",serif;letter-spacing:.5em;font-size:1.15rem;color:var(--seal2);margin:0 0 20px;border-right:1px solid var(--line-soft);padding-right:12px;max-height:180px}
+body.atelier .works-filter{display:flex;flex-direction:column;gap:2px;margin:0;padding:0}
+body.atelier .chip{text-align:left;background:transparent;border:0;border-bottom:1px solid var(--line-soft);border-radius:0;padding:12px 8px 12px 26px;font:inherit;font-weight:700;letter-spacing:.1em;cursor:pointer;color:var(--ink2);position:relative;transition:padding .15s}
+body.atelier .chip::before{content:"";position:absolute;left:6px;top:50%;width:8px;height:8px;border:1.5px solid var(--ink);border-radius:50%;transform:translateY(-50%)}
+body.atelier .chip:hover{color:var(--ink);padding-left:32px}
+body.atelier .chip[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+body.atelier .chip[aria-pressed="true"]::before{background:var(--seal);border-color:var(--seal)}
+body.atelier .work-count{letter-spacing:.14em;color:var(--seal2);margin:22px 0 0;font-weight:700}
+body.atelier .work-grid{display:grid;grid-template-columns:1fr 1fr;gap:38px 28px;counter-reset:worknum}
+body.atelier .work{background:#fdfaf1;border:1px solid var(--line);padding:16px 16px 20px;box-shadow:6px 8px 0 rgba(26,26,24,.16);display:flex;flex-direction:column;counter-increment:worknum;position:relative}
+body.atelier .work[hidden]{display:none}
+body.atelier .work:first-child{grid-column:1/-1}
+body.atelier .work-media{aspect-ratio:16/9;display:block;position:relative;overflow:hidden;background:#171713;border:1px solid var(--ink)}
+body.atelier .work:first-child .work-media{aspect-ratio:21/9}
+body.atelier .work-media video{width:100%;height:100%;display:block;object-fit:contain;background:#171713}
+body.atelier .work .thumb{display:block;overflow:hidden;background:#e9e0ca;border:1px solid var(--ink)}
+body.atelier .work .thumb img{width:100%;height:300px;object-fit:contain;display:block}
+body.atelier .work .body{position:relative;padding:20px 4px 0;display:flex;flex-direction:column;gap:8px}
+body.atelier .work .body::before{content:counter(worknum,decimal-leading-zero);position:absolute;top:14px;right:2px;font-family:"STKaiti","KaiTi",serif;color:var(--seal);font-weight:700;letter-spacing:.14em;font-size:1.15rem}
+body.atelier .work h3{font-family:"STKaiti","KaiTi","Songti SC",serif;font-size:1.5rem;line-height:1.3;margin:0;padding-right:46px}
+body.atelier .work:first-child h3{font-size:2.1rem}
+body.atelier .work p{color:var(--ink2);line-height:1.8;margin:0}
+body.atelier .work .spec{letter-spacing:.12em;color:var(--jade);font-size:.86rem;border-top:1px solid var(--line-soft);padding-top:11px;background:none;text-align:left}
+body.atelier .tag{align-self:flex-start;font-size:.78rem;font-weight:800;letter-spacing:.26em;background:var(--seal);color:#fdf6e9;padding:4px 10px;border-radius:2px;transform:rotate(-1deg)}
+body.atelier .fineprint,body.atelier .works-more{max-width:1180px;margin:28px auto;padding:0 28px;color:var(--ink2);line-height:1.85}
+body.atelier .cta-band{max-width:1180px;margin:58px auto;background:linear-gradient(150deg,#23231e,#13130f);color:var(--paper);border:1px solid #000;outline:4px double rgba(243,236,220,.28);outline-offset:-12px;padding:66px clamp(26px,6vw,76px);text-align:left;position:relative;overflow:hidden}
+body.atelier .cta-band h2{font-family:"STKaiti","KaiTi",serif;font-size:clamp(2.2rem,5vw,4rem);margin:0 0 16px;color:#fdf6e9;letter-spacing:.04em}
+body.atelier .cta-actions{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+body.atelier .btn-light{background:var(--seal);color:#fdf6e9;border-color:var(--seal2)}
+body.atelier .btn-outline-light{background:transparent;color:var(--paper);border-color:rgba(243,236,220,.65);box-shadow:3px 3px 0 rgba(176,58,46,.8)}
+/* footer */
+body.atelier footer{max-width:none;background:#12120e;color:rgba(243,236,220,.82);padding:66px clamp(24px,6vw,80px) 42px;margin-top:72px;line-height:1.85;border-top:4px solid var(--seal)}
+body.atelier footer a{color:#e8cf9a;text-decoration:none}
+body.atelier footer a:hover{text-decoration:underline}
+body.atelier .footer-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;margin-top:34px;border-top:1px solid rgba(243,236,220,.28);padding-top:30px}
+body.atelier .fcol a{display:block;padding:5px 0}
+body.atelier .hidden{display:none!important}
+body.atelier .modal{position:fixed;inset:0;background:rgba(18,18,14,.74);display:grid;place-items:center;z-index:90;padding:20px}
+body.atelier .modal-box{background:var(--paper2);border:1px solid var(--ink);outline:4px double var(--line-soft);outline-offset:-11px;padding:38px;max-width:480px;width:100%}
+/* visit counter — retained */
+body.atelier .visit-band{max-width:1180px;margin:0 auto;padding:38px 28px 4px;display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+body.atelier .visit-band .vb-label{writing-mode:vertical-rl;font-family:"STKaiti","KaiTi",serif;letter-spacing:.4em;font-size:1rem;color:var(--seal2);border-right:1px solid var(--line);padding-right:10px;max-height:120px}
+body.atelier .visit-band .vb-num{font-family:"STKaiti","KaiTi",serif;font-size:clamp(2.8rem,5vw,4.4rem);line-height:1;color:var(--ink)}
+body.atelier .visit-band .vb-note{color:var(--ink2);font-size:.92rem;letter-spacing:.06em}
+/* legacy overrides */
+body.atelier .card.hero,body.atelier.atelier-works .hero{border-radius:0!important;margin:0!important;padding:0!important;border:0!important;outline:none!important;box-shadow:none!important;text-align:left!important;max-width:none!important}
+body.atelier .hero::before,body.atelier .hero::after{content:none!important;display:none!important}
+body.atelier .card>h2,body.atelier .hero h2{display:block!important;text-align:left!important}
+body.atelier .trust-strip li{box-shadow:2px 2px 0 rgba(26,26,24,.75)!important}
+body.atelier .eyebrow{display:none}
+@media(max-width:980px){
+ body.atelier .hero-inner{grid-template-columns:48px 1fr;padding-top:46px}
+ body.atelier .hero-stage{grid-column:2;max-width:560px}
+ body.atelier .hero-inner>.trust-strip,body.atelier .hero-inner>.hero-cta,body.atelier .hero-inner>.hero-stats{grid-column:2}
+ body.atelier .works-layout{grid-template-columns:1fr}
+ body.atelier .works-rail{position:static}
+ body.atelier .works-rail .rail-title{writing-mode:horizontal-tb;max-height:none;border-right:0;border-bottom:1px solid var(--line-soft);padding:0 0 10px}
+ body.atelier .works-filter{flex-direction:row;flex-wrap:wrap}
+ body.atelier .chip{border:1px solid var(--line);padding:9px 14px 9px 26px}
+ body.atelier .spec-strip{grid-template-columns:1fr 1fr}
+ body.atelier .spec{border-top:1px solid var(--line-soft)}
+ body.atelier .pricing-grid,body.atelier .how-steps{grid-template-columns:1fr}
+ body.atelier .price-card.popular{transform:none}
+ body.atelier .site-nav{display:none}
+ body.atelier .brand p{display:none}
+ body.atelier .hero .seal-stamp{width:58px;height:58px;font-size:1.15rem;top:18px}
+}
+@media(max-width:680px){
+ body.atelier .card{padding:48px 22px;margin:44px 14px}
+ body.atelier .hero-inner{grid-template-columns:1fr;padding-bottom:104px}
+ body.atelier .ink-rail{writing-mode:horizontal-tb;letter-spacing:.4em;border:0;border-bottom:1px solid var(--line);padding:0 0 14px;justify-content:flex-start;font-size:1.25rem}
+ body.atelier .hero-stage,body.atelier .hero-inner>.trust-strip,body.atelier .hero-inner>.hero-cta,body.atelier .hero-inner>.hero-stats{grid-column:1}
+ body.atelier #examples,body.atelier #faq,body.atelier .feature-list,body.atelier .guide-step,body.atelier .work-grid{grid-template-columns:1fr}
+ body.atelier .guide-step:nth-of-type(even) img{order:0}
+ body.atelier .hero-stats{grid-template-columns:1fr 1fr 1fr}
+ body.atelier .hero-stats b{font-size:1.4rem}
+ body.atelier .footer-cols{grid-template-columns:1fr}
+ body.atelier .work:first-child .work-media{aspect-ratio:16/9}
+ body.atelier .spec-strip{margin-left:14px;margin-right:14px}
+}
+/* fix vs legacy inline works styles */
+body.atelier.atelier-works .hero h2{color:var(--ink)!important;-webkit-text-fill-color:var(--ink)!important;background:none!important}
+body.atelier.atelier-works .hero h2 em{color:var(--seal)!important;-webkit-text-fill-color:var(--seal)!important}
+body.atelier .lang-select{color:var(--ink)!important;background:var(--paper2)!important;border-color:var(--ink)!important}
+body.atelier .trust-strip li{color:var(--ink)!important;background:rgba(250,245,233,.75)!important}
+body.atelier .work,body.atelier .work-media,body.atelier .work .thumb{border-radius:2px!important}
+body.atelier.atelier-works .hero .seal-stamp{top:auto;bottom:166px;right:38px}
+body.atelier .hero-stats b{color:var(--seal2)!important}
