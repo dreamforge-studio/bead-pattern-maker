@@ -11,6 +11,7 @@
 <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="atelier.css">
 <style>
   /* --- works page (2026-12-24 premium refresh) --- */
   main { max-width: 1180px; }
@@ -199,7 +200,7 @@
   gtag('config', 'G-WRM6XSKREX');
 </script>
 </head>
-<body>
+<body class="atelier atelier-works">
 <header class="topbar">
   <div class="brand">
     <img src="icons/icon-192.png" alt="" width="40" height="40">
@@ -208,6 +209,7 @@
       <p>AI 媒体与工具工作室</p>
     </div>
   </div>
+  <nav class="site-nav"><a href="index-zh.html">工具</a><a href="studio-zh.html">工作室</a><a href="store-zh.html">商店</a><a class="nav-cta" href="mailto:a13259605261@163.com">开始项目</a></nav>
   <p class="privacy">AI 视频 · 设计 · 工具——数字交付，全球可达</p>
   <select class="lang-select" id="langSelect" aria-label="Language / 语言 / 言語 / 언어 / Langue" title="Language">
       <option value="works.html">English</option>
@@ -220,16 +222,16 @@
 </header>
 
 <main>
-  <section class="hero">
-    <p class="eyebrow">作品集</p>
-    <h2>作品自己会说话</h2>
-    <p class="lead">下面全部是本工作室已完成的作品。视频直接在浏览器里播放——点一下就能看。按分类筛选，快速找到你需要的那一类。</p>
+  <section class="hero"><div class="hero-ghost" aria-hidden="true">作品集</div><div class="hero-inner"><div class="hero-copy">
+    <p class="eyebrow2">造梦工场 · 作品集</p>
+    <h2>作品<br><em>自己会说话</em></h2>
+    </div><div class="hero-side"><p class="lead">下面全部是本工作室已完成的作品。视频直接在浏览器里播放——点一下就能看。按分类筛选，快速找到你需要的那一类。</p>
     <div class="hero-actions">
       <a class="btn btn-primary" href="studio-zh.html#services">查看服务</a>
       <a class="btn btn-outline" href="mailto:a13259605261@163.com">订做同类作品</a>
-    </div>
-  </section>
-
+    </div><div class="hero-stats"><div><b>30</b><span>件已完成作品</span></div><div><b>11</b><span>个分类</span></div><div><b>4K</b><span>交付规格</span></div></div></div></div></section>
+  <div class="marquee" aria-hidden="true"><div class="marquee-track"><span>企业片 ◆ 短剧 ◆ 产品广告 ◆ 定制MV ◆ 设计 ◆ 工具 ◆&nbsp;</span><span>企业片 ◆ 短剧 ◆ 产品广告 ◆ 定制MV ◆ 设计 ◆ 工具 ◆&nbsp;</span></div></div>
+  <div class="works-layout"><aside class="works-rail"><p class="rail-title">索引 / 筛选</p>
   <nav class="works-filter" aria-label="Filter works by category" id="worksFilter">
     <button class="chip" type="button" data-filter="all" aria-pressed="true">全部作品</button>
     <button class="chip" type="button" data-filter="corporate" aria-pressed="false">企业片</button>
@@ -244,7 +246,7 @@
     <button class="chip" type="button" data-filter="ppt" aria-pressed="false">PPT</button>
     <button class="chip" type="button" data-filter="tools" aria-pressed="false">工具</button>
   </nav>
-  <p class="work-count"><span id="workCount">30</span> / 共 30 件</p>
+  <p class="work-count"><span id="workCount">30</span> / 共 30 件</p></aside>
 
   <section class="work-grid" id="workGrid">
     <article class="work" data-cat="corporate">
@@ -548,7 +550,7 @@
         <a class="card-link" href="index-zh.html">打开工具 →</a>
       </div>
     </article>
-  </section>
+  </section></div>
   <p class="fineprint">以上设计作品为工作室演示样板，用于展示风格与制作水准；图中所用品牌均为虚构。视频在浏览器里直接播放——点一下视频即可观看。《数据入道》完整剧集发布于 B 站。</p>
 
   <p class="works-more"><a class="btn btn-primary" href="studio-zh.html#services">查看服务与价格</a></p>
@@ -562,6 +564,8 @@
       <a class="btn btn-outline-light" href="studio-zh.html#services">查看服务</a>
     </div>
   </section>
+<div class="visit-band"><span class="vb-label">网站访问</span><span class="vb-num" id="visitCount">…</span><span class="vb-note">2026-12-24 起实时计数 · 历史数据在 Google Analytics</span></div>
+<script src="counter.js"></script>
 </main>
 
 <footer>

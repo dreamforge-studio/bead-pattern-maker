@@ -25,6 +25,7 @@
 <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="atelier.css">
 <link rel="alternate" hreflang="en" href="https://dreamforge-studio.github.io/bead-pattern-maker/index.html">
 <link rel="alternate" hreflang="zh-CN" href="https://dreamforge-studio.github.io/bead-pattern-maker/index-zh.html">
 <link rel="alternate" hreflang="ja" href="https://dreamforge-studio.github.io/bead-pattern-maker/index-ja.html">
@@ -40,7 +41,7 @@
   gtag('config', 'G-WRM6XSKREX');
 </script>
 </head>
-<body>
+<body class="atelier atelier-home">
 <header class="topbar">
   <div class="brand">
     <img src="icons/icon-192.png" alt="" width="40" height="40">
@@ -49,6 +50,7 @@
       <p>把任何照片变成 Perler / Hama 拼豆图纸 — 免费，就在浏览器里完成。</p>
     </div>
   </div>
+  <nav class="site-nav"><a href="works-zh.html">作品</a><a href="studio-zh.html">工作室</a><a href="store-zh.html">商店</a><a class="nav-cta" href="#pricing">价格</a></nav>
   <p class="privacy">🔒 照片不离开你的设备，全部在本机处理。</p>
   <select class="lang-select" id="langSelect" aria-label="Language / 语言 / 言語 / 언어 / Langue" title="Language">
       <option value="index.html">English</option>
@@ -61,11 +63,12 @@
 </header>
 
 <main>
-  <section class="card hero" id="hero">
-    <h2 class="hero-title">你的照片，变成一张真能拼出来的拼豆图纸</h2>
+  <section class="card hero" id="hero"><div class="hero-ghost" aria-hidden="true">造梦工场</div><div class="hero-inner"><div class="hero-copy">
+    <p class="eyebrow2">造梦工场 · 免费工具</p>
+    <h2 class="hero-title">你的照片，<br>变成一张<em>真能拼出来</em>的<br>拼豆图纸</h2>
     <p class="hero-sub">拖动滑块对比看看。这张图纸是本工具真实生成的，不是效果图 —
     <strong>40 × 40 颗豆 · 21 种颜色 · 1600 颗豆</strong>，还附精确的采购清单。</p>
-    <div class="compare" id="heroCompare">
+    </div><div class="hero-stage"><div class="compare" id="heroCompare">
       <img class="cmp-base" src="examples/cat-pattern.png" alt="由猫咪照片生成的拼豆图纸">
       <img class="cmp-top" id="cmpTop" src="examples/cat-original.png" alt="原图：卡通猫脸">
       <span class="cmp-label cmp-label-l">原图</span>
@@ -82,13 +85,16 @@
       <span style="background:#8CC63E"></span><span style="background:#6E3B26"></span>
       <span style="background:#F1E4C3"></span><span style="background:#17181A"></span>
     </div>
+    </div>
     <ul class="trust-strip">
       <li>✓ 无需注册</li>
       <li>✓ 100% 在浏览器里运行 — 照片从不上传</li>
       <li>✓ 免费开始</li>
     </ul>
-    <p class="hero-cta"><a href="#step-upload" class="btn btn-primary">生成我的图纸 ↓</a></p>
-  </section>
+    <p class="hero-cta"><a href="#step-upload" class="btn btn-primary">生成我的图纸 ↓</a><a href="works-zh.html" class="btn btn-outline">看工作室作品</a></p>
+    <div class="hero-stats"><div><b>100</b><span>种拼豆颜色带色号</span></div><div><b>200</b><span>颗最大图案宽度</span></div><div><b>0</b><span>张照片上传</span></div></div>
+  </div></section>
+  <div class="marquee" aria-hidden="true"><div class="marquee-track"><span>照片 → 图纸 ◆ 精确颗数清单 ◆ 100% 浏览器本地运行 ◆ 无需注册 ◆&nbsp;</span><span>照片 → 图纸 ◆ 精确颗数清单 ◆ 100% 浏览器本地运行 ◆ 无需注册 ◆&nbsp;</span></div></div>
 
   
   <section class="spec-strip reveal" aria-label="工具规格速览">
@@ -461,6 +467,8 @@
       <p>可以。在图纸下方的调色板里选一个颜色，点想改的格子即可；橡皮擦可以把格子清空。每次修改后购物清单都会重新计数，撤销可以逐步退回你的修改。</p>
     </details>
   </section>
+<div class="visit-band"><span class="vb-label">网站访问</span><span class="vb-num" id="visitCount">…</span><span class="vb-note">2026-12-24 起实时计数 · 历史数据在 Google Analytics</span></div>
+<script src="counter.js"></script>
 </main>
 
 <footer>

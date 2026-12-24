@@ -25,6 +25,7 @@
 <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="atelier.css">
 <link rel="alternate" hreflang="en" href="https://dreamforge-studio.github.io/bead-pattern-maker/index.html">
 <link rel="alternate" hreflang="zh-CN" href="https://dreamforge-studio.github.io/bead-pattern-maker/index-zh.html">
 <link rel="alternate" hreflang="ja" href="https://dreamforge-studio.github.io/bead-pattern-maker/index-ja.html">
@@ -40,7 +41,7 @@
   gtag('config', 'G-WRM6XSKREX');
 </script>
 </head>
-<body>
+<body class="atelier atelier-home">
 <header class="topbar">
   <div class="brand">
     <img src="icons/icon-192.png" alt="" width="40" height="40">
@@ -49,6 +50,7 @@
       <p>Turn any photo into a Perler / Hama bead pattern — free, right in your browser.</p>
     </div>
   </div>
+  <nav class="site-nav"><a href="works.html">Works</a><a href="studio.html">Studio</a><a href="store.html">Store</a><a class="nav-cta" href="#pricing">Pricing</a></nav>
   <p class="privacy">🔒 Your photo never leaves your device. Everything runs locally.</p>
   <select class="lang-select" id="langSelect" aria-label="Language / 语言 / 言語 / 언어 / Langue" title="Language">
       <option value="index.html" selected>English</option>
@@ -61,11 +63,12 @@
 </header>
 
 <main>
-  <section class="card hero" id="hero">
-    <h2 class="hero-title">Your photo, turned into a bead pattern you can actually build</h2>
+  <section class="card hero" id="hero"><div class="hero-ghost" aria-hidden="true">DREAMFORGE</div><div class="hero-inner"><div class="hero-copy">
+    <p class="eyebrow2">Dreamforge Studio · Free Tool</p>
+    <h2 class="hero-title">Your photo,<br>turned into a <em>bead pattern</em><br>you can actually build</h2>
     <p class="hero-sub">Drag the slider to compare. This is a real pattern made by this tool, not a mockup —
     <strong>40 × 40 beads · 21 colors · 1,600 beads</strong>, with an exact shopping list to match.</p>
-    <div class="compare" id="heroCompare">
+    </div><div class="hero-stage"><div class="compare" id="heroCompare">
       <img class="cmp-base" src="examples/cat-pattern.png" alt="Bead pattern generated from the cat photo">
       <img class="cmp-top" id="cmpTop" src="examples/cat-original.png" alt="Original photo: cartoon cat face">
       <span class="cmp-label cmp-label-l">Photo</span>
@@ -82,13 +85,16 @@
       <span style="background:#8CC63E"></span><span style="background:#6E3B26"></span>
       <span style="background:#F1E4C3"></span><span style="background:#17181A"></span>
     </div>
+    </div>
     <ul class="trust-strip">
       <li>✓ No sign-up</li>
       <li>✓ 100% in your browser — photos are never uploaded</li>
       <li>✓ Free to start</li>
     </ul>
-    <p class="hero-cta"><a href="#step-upload" class="btn btn-primary">Make my pattern ↓</a></p>
-  </section>
+    <p class="hero-cta"><a href="#step-upload" class="btn btn-primary">Make my pattern ↓</a><a href="works.html" class="btn btn-outline">See studio works</a></p>
+    <div class="hero-stats"><div><b>100</b><span>bead colors with codes</span></div><div><b>200</b><span>beads wide maximum</span></div><div><b>0</b><span>photos uploaded, ever</span></div></div>
+  </div></section>
+  <div class="marquee" aria-hidden="true"><div class="marquee-track"><span>Photo → Pattern ◆ Exact bead counts ◆ 100% in your browser ◆ No sign-up ◆&nbsp;</span><span>Photo → Pattern ◆ Exact bead counts ◆ 100% in your browser ◆ No sign-up ◆&nbsp;</span></div></div>
 
   
   <section class="spec-strip reveal" aria-label="Tool specifications at a glance">
@@ -484,6 +490,8 @@
       <p>Yes. Under your pattern, pick any palette color and tap the cells you want to change — or use the eraser to clear a cell back to empty. The shopping list recounts itself after every edit, and Undo steps back through your changes.</p>
     </details>
   </section>
+<div class="visit-band"><span class="vb-label">Site visits</span><span class="vb-num" id="visitCount">…</span><span class="vb-note">counted live since Dec 24, 2026 · full history in Google Analytics</span></div>
+<script src="counter.js"></script>
 </main>
 
 <footer>

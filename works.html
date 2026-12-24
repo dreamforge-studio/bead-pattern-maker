@@ -11,6 +11,7 @@
 <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
 <link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="atelier.css">
 <style>
   /* --- works page (2026-12-24 premium refresh) --- */
   main { max-width: 1180px; }
@@ -199,7 +200,7 @@
   gtag('config', 'G-WRM6XSKREX');
 </script>
 </head>
-<body>
+<body class="atelier atelier-works">
 <header class="topbar">
   <div class="brand">
     <img src="icons/icon-192.png" alt="" width="40" height="40">
@@ -208,6 +209,7 @@
       <p>AI Media &amp; Tools Studio</p>
     </div>
   </div>
+  <nav class="site-nav"><a href="index.html">Tool</a><a href="studio.html">Studio</a><a href="store.html">Store</a><a class="nav-cta" href="mailto:a13259605261@163.com">Start a project</a></nav>
   <p class="privacy">AI video · design · tools — delivered digitally, worldwide</p>
   <select class="lang-select" id="langSelect" aria-label="Language / 语言 / 言語 / 언어 / Langue" title="Language">
       <option value="works.html" selected>English</option>
@@ -220,17 +222,17 @@
 </header>
 
 <main>
-  <section class="hero">
-    <p class="eyebrow">Portfolio</p>
-    <h2>Work that speaks for itself</h2>
-    <p class="lead">Every piece below is finished work from this studio. Videos play right here
+  <section class="hero"><div class="hero-ghost" aria-hidden="true">WORKS</div><div class="hero-inner"><div class="hero-copy">
+    <p class="eyebrow2">Dreamforge Studio · Portfolio</p>
+    <h2>Work that<br><em>speaks</em> for itself</h2>
+    </div><div class="hero-side"><p class="lead">Every piece below is finished work from this studio. Videos play right here
     in your browser — tap one to watch. Filter by category to find the kind of work you need.</p>
     <div class="hero-actions">
       <a class="btn btn-primary" href="studio.html#services">Browse services</a>
       <a class="btn btn-outline" href="mailto:a13259605261@163.com">Order a piece like these</a>
-    </div>
-  </section>
-
+    </div><div class="hero-stats"><div><b>30</b><span>finished pieces</span></div><div><b>11</b><span>categories</span></div><div><b>4K</b><span>delivery ready</span></div></div></div></div></section>
+  <div class="marquee" aria-hidden="true"><div class="marquee-track"><span>Corporate Film ◆ Short Drama ◆ Product Ads ◆ Custom MV ◆ Design ◆ Tools ◆&nbsp;</span><span>Corporate Film ◆ Short Drama ◆ Product Ads ◆ Custom MV ◆ Design ◆ Tools ◆&nbsp;</span></div></div>
+  <div class="works-layout"><aside class="works-rail"><p class="rail-title">Index / Filter</p>
   <nav class="works-filter" aria-label="Filter works by category" id="worksFilter">
     <button class="chip" type="button" data-filter="all" aria-pressed="true">All work</button>
     <button class="chip" type="button" data-filter="corporate" aria-pressed="false">Corporate Film</button>
@@ -245,7 +247,7 @@
     <button class="chip" type="button" data-filter="ppt" aria-pressed="false">PPT Decks</button>
     <button class="chip" type="button" data-filter="tools" aria-pressed="false">Tools</button>
   </nav>
-  <p class="work-count"><span id="workCount">30</span> / 30 pieces</p>
+  <p class="work-count"><span id="workCount">30</span> / 30 pieces</p></aside>
 
   <section class="work-grid" id="workGrid">
     <article class="work" data-cat="corporate">
@@ -549,7 +551,7 @@
         <a class="card-link" href="index.html">Open the tool →</a>
       </div>
     </article>
-  </section>
+  </section></div>
   <p class="fineprint">Design pieces above are studio demonstration samples created to show style and
   production quality; the brands shown are fictional. Videos play in your browser — tap a video
   to watch it. Full episodes of Data Ascension are published on Bilibili.</p>
@@ -565,6 +567,8 @@
       <a class="btn btn-outline-light" href="studio.html#services">Browse services</a>
     </div>
   </section>
+<div class="visit-band"><span class="vb-label">Site visits</span><span class="vb-num" id="visitCount">…</span><span class="vb-note">counted live since Dec 24, 2026 · full history in Google Analytics</span></div>
+<script src="counter.js"></script>
 </main>
 
 <footer>
