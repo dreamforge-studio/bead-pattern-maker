@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your Love Story, The Movie — A 30-Second Valentine's Film From Your Photos</title>
+<meta name="description" content="Turn your photos into a Hollywood-style 30-second Valentine's movie. Free poster preview — no payment to preview. Delivered in 24 hours. Order by Feb 12.">
+<style>
+  :root{--bg:#14090f;--card:#22101a;--gold:#e8b86d;--rose:#e5486c;--text:#f7ecec;--muted:#c9a9b4;--line:#3d2230}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:Georgia,'Times New Roman',serif;background:var(--bg);color:var(--text);line-height:1.6}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+  header{padding:18px 0;display:flex;justify-content:space-between;align-items:center}
+  .logo{font-size:20px;letter-spacing:2px;color:var(--gold)}
+  .deadline{background:var(--rose);color:#fff;padding:6px 14px;border-radius:20px;font-size:14px;font-family:Arial,sans-serif}
+  .hero{text-align:center;padding:56px 0 40px}
+  .hero h1{font-size:clamp(34px,6vw,58px);line-height:1.15;font-weight:normal}
+  .hero h1 em{color:var(--gold)}
+  .hero p{color:var(--muted);font-size:19px;margin:18px auto 28px;max-width:640px}
+  .cta{display:inline-block;background:var(--rose);color:#fff;padding:16px 36px;border-radius:30px;font-size:18px;text-decoration:none;font-family:Arial,sans-serif;font-weight:bold}
+  .cta:hover{background:#c93757}
+  .small{font-size:14px;color:var(--muted);margin-top:12px;font-family:Arial,sans-serif}
+  .poster-demo{margin:36px auto;max-width:340px;aspect-ratio:2/3;border-radius:14px;overflow:hidden;position:relative;
+    background:linear-gradient(160deg,#3a1c33 0%,#7a2b4a 45%,#e8b86d 130%);border:1px solid var(--line);
+    display:flex;flex-direction:column;justify-content:flex-end;align-items:center;padding:28px 20px;text-align:center}
+  .poster-demo .names{font-size:34px;letter-spacing:4px;color:#fff}
+  .poster-demo .tag{color:var(--gold);letter-spacing:3px;font-size:13px;font-family:Arial,sans-serif;margin-top:6px}
+  .poster-demo .heart{font-size:64px;margin-bottom:auto;padding-top:70px}
+  .poster-demo .wm{position:absolute;top:14px;right:-34px;transform:rotate(35deg);background:rgba(0,0,0,.45);
+    color:#fff;font-size:12px;padding:4px 40px;font-family:Arial,sans-serif;letter-spacing:2px}
+  section{padding:44px 0}
+  h2{text-align:center;font-size:32px;font-weight:normal;margin-bottom:8px}
+  .sub{text-align:center;color:var(--muted);margin-bottom:32px}
+  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px}
+  .step{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px;text-align:center}
+  .step .n{width:38px;height:38px;border-radius:50%;background:var(--gold);color:#14090f;font-weight:bold;
+    display:flex;align-items:center;justify-content:center;margin:0 auto 12px;font-family:Arial,sans-serif}
+  .step h3{font-size:17px;margin-bottom:6px}
+  .step p{color:var(--muted);font-size:14px}
+  .preview{background:var(--card);border:1px solid var(--gold);border-radius:18px;padding:34px;max-width:640px;margin:0 auto}
+  .preview label{display:block;font-family:Arial,sans-serif;font-size:14px;margin:16px 0 6px;color:var(--muted)}
+  .preview input[type=text],.preview input[type=email]{width:100%;padding:13px;border-radius:10px;border:1px solid var(--line);
+    background:#180b13;color:var(--text);font-size:16px}
+  .upload{border:2px dashed var(--line);border-radius:12px;padding:30px;text-align:center;color:var(--muted);
+    font-family:Arial,sans-serif;cursor:pointer}
+  .upload:hover{border-color:var(--gold)}
+  .preview button{width:100%;margin-top:22px;background:var(--rose);color:#fff;border:0;padding:16px;
+    border-radius:30px;font-size:17px;font-weight:bold;cursor:pointer;font-family:Arial,sans-serif}
+  .preview button:hover{background:#c93757}
+  .prices{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;align-items:stretch}
+  .price{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:30px;text-align:center}
+  .price.hot{border-color:var(--gold);transform:scale(1.03)}
+  .price .badge{color:var(--gold);font-family:Arial,sans-serif;font-size:12px;letter-spacing:2px}
+  .price h3{font-size:22px;margin:6px 0}
+  .price .amt{font-size:46px;color:var(--gold)}
+  .price ul{list-style:none;text-align:left;margin:18px 0;color:var(--muted);font-size:15px}
+  .price li{padding:5px 0 5px 24px;position:relative}
+  .price li:before{content:"✓";position:absolute;left:0;color:var(--rose)}
+  .price a{display:block;background:transparent;border:1px solid var(--gold);color:var(--gold);
+    padding:13px;border-radius:26px;text-decoration:none;font-family:Arial,sans-serif;font-weight:bold}
+  .price.hot a{background:var(--rose);border-color:var(--rose);color:#fff}
+  .addons{text-align:center;color:var(--muted);margin-top:22px;font-size:15px}
+  .trust{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+  .quote{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+  .quote .stars{color:var(--gold);letter-spacing:3px}
+  .quote p{font-style:italic;margin:10px 0;color:var(--text)}
+  .quote span{color:var(--muted);font-size:14px;font-family:Arial,sans-serif}
+  .faq{max-width:760px;margin:0 auto}
+  .faq details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 22px;margin-bottom:12px}
+  .faq summary{cursor:pointer;font-size:17px}
+  .faq p{color:var(--muted);margin-top:10px;font-size:15px}
+  footer{text-align:center;color:var(--muted);padding:40px 0 50px;font-size:14px;font-family:Arial,sans-serif}
+  .final{text-align:center;padding:20px 0 10px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo">YOUR LOVE STORY ✦ THE MOVIE</div>
+    <div class="deadline">Order by Feb 12 — delivered in 24h</div>
+  </header>
+
+  <div class="hero">
+    <h1>Your love story deserves<br><em>a movie.</em></h1>
+    <p>Send us 1–2 photos. We turn them into a Hollywood-style 30-second Valentine's film — with your names in the end credits. Preview your movie poster free first.</p>
+    <a class="cta" href="#preview">Get My Free Poster Preview</a>
+    <div class="small">Free preview · No payment to preview · Delivered within 24 hours</div>
+
+    <div style="margin:36px auto;max-width:760px">
+      <video controls playsinline preload="metadata" poster="valentine-poster.jpg" style="width:100%;border-radius:14px;display:block">
+        <source src="valentine-sample.mp4" type="video/mp4">
+      </video>
+      <div class="small">↑ Sample film: Emma &amp; Liam — made from 2 photos. Yours stars you two.</div>
+    </div>
+    <div class="poster-demo" aria-label="Sample movie poster" style="background:url('valentine-poster.jpg') center/cover">
+      <div class="wm">FREE PREVIEW</div>
+      <div class="heart"></div>
+      <div class="names">EMMA &amp; LIAM</div>
+      <div class="tag">A 30-SECOND LOVE STORY</div>
+    </div>
+    <div class="small">↑ Your poster looks like this — with your faces and your names.</div>
+  </div>
+
+  <section>
+    <h2>How it works</h2>
+    <p class="sub">Five simple steps. You approve everything before we make your film.</p>
+    <div class="steps">
+      <div class="step"><div class="n">1</div><h3>Free poster</h3><p>Upload a photo, get your movie poster preview within 24h. Free, no card.</p></div>
+      <div class="step"><div class="n">2</div><h3>Pick your package</h3><p>Love the poster? Choose Poster $9, Teaser $10, Classic $19, Deluxe $39 or Premiere $59 and check out.</p></div>
+      <div class="step"><div class="n">3</div><h3>Approve the story</h3><p>Pick a story (first meeting, long-distance reunion, the proposal…) and your end-credit line. You approve before we start.</p></div>
+      <div class="step"><div class="n">4</div><h3>We make your film</h3><p>Our studio generates and edits your film with music and end credits.</p></div>
+      <div class="step"><div class="n">5</div><h3>Delivered in 24h</h3><p>Download link + full-resolution poster. Ready to gift on Feb 14.</p></div>
+    </div>
+  </section>
+
+  <section id="preview">
+    <h2>Free poster preview</h2>
+    <p class="sub">No payment, no card. We email your poster within 24 hours.</p>
+    <form class="preview" onsubmit="var n=this.querySelector('input[type=text]').value,e=this.querySelector('input[type=email]').value;location.href='mailto:a13259605262@gmail.com?subject='+encodeURIComponent('Free Valentine poster preview - '+n)+'&body='+encodeURIComponent('Names: '+n+'\nReply email: '+e+'\nPlease attach 1-2 clear photos of you two to this email. We reply with your free poster preview within 24 hours.');return false;">
+      <label>Attach 1–2 photos in the email that opens</label>
+      <div class="upload" onclick="document.getElementById('photo').click()">📷 Click to upload your photo<br><span style="font-size:13px">JPG or PNG · clear faces work best</span></div>
+      <input type="file" id="photo" accept="image/*" multiple hidden onchange="this.previousElementSibling.innerHTML='✓ Photo added — looking good!'">
+      <label>Your names (for the poster &amp; end credits)</label>
+      <input type="text" placeholder="e.g. Emma &amp; Liam" required>
+      <label>Your email (we send the poster here)</label>
+      <input type="email" placeholder="you@email.com" required>
+      <button type="submit">Send My Free Poster →</button>
+      <div class="small" style="text-align:center">Your photos are only used to make your poster &amp; film, and deleted 7 days after delivery.</div>
+    </form>
+  </section>
+
+  <section>
+    <h2>Choose your premiere</h2>
+    <p class="sub">Every package includes the full-resolution poster and 24-hour delivery.</p>
+    <div class="prices">
+      <div class="price">
+        <div class="badge">STARTER</div>
+        <h3>Poster</h3>
+        <div class="amt">$9</div>
+        <ul><li>1 movie poster, full resolution</li><li>Your faces + your names</li><li>Print-ready file</li><li>24-hour delivery</li></ul>
+        <a href="#preview">Start with free poster</a>
+      </div>
+      <div class="price">
+        <div class="badge">TEASER</div>
+        <h3>Teaser</h3>
+        <div class="amt">$10</div>
+        <ul><li>15-second teaser film</li><li>1 movie poster</li><li>End credits with your names</li><li>1080p download · 24-hour delivery</li></ul>
+        <a href="#preview">Start with free poster</a>
+      </div>
+      <div class="price">
+        <div class="badge">MOST GIFTED</div>
+        <h3>Classic</h3>
+        <div class="amt">$19</div>
+        <ul>
+          <li>30-second film (3 scenes)</li>
+          <li>1 movie poster, full resolution</li>
+          <li>End credits with your names + your line</li>
+          <li>1080p download</li>
+          <li>24-hour delivery</li>
+          <li>1 free small revision</li>
+        </ul>
+        <a href="#preview">Start with free poster</a>
+      </div>
+      <div class="price hot">
+        <div class="badge">★ BEST VALUE</div>
+        <h3>Deluxe</h3>
+        <div class="amt">$39</div>
+        <ul>
+          <li>45-second film (4–5 scenes)</li>
+          <li>2 posters in different styles</li>
+          <li>End credits + a spoken line in English</li>
+          <li>1080p download</li>
+          <li>24-hour delivery</li>
+          <li>2 free small revisions</li>
+        </ul>
+        <a href="#preview">Start with free poster</a>
+      </div>
+      <div class="price">
+        <div class="badge">FOR THE BIG MOMENT</div>
+        <h3>Premiere</h3>
+        <div class="amt">$59</div>
+        <ul>
+          <li>60-second film (6 scenes)</li>
+          <li>3 posters in different styles</li>
+          <li>Full voice-over narration</li>
+          <li>Horizontal + vertical versions for social</li>
+          <li>Priority 12-hour delivery</li>
+          <li>3 free small revisions</li>
+        </ul>
+        <a href="#preview">Start with free poster</a>
+      </div>
+    </div>
+    <p class="addons">Add-ons at checkout: vertical version +$9 · extra poster style +$9 · extra scene +$14 · 6-hour rush +$19 · print-ready A3 poster file +$9</p>
+  </section>
+
+  <section><h2>Sample first, pay later</h2><p class="sub">This is a new Valentine's studio offer. Watch the Emma &amp; Liam sample above, get your free poster preview, and only pay if you love it. Secure checkout via Creem / Gumroad (links added at checkout) · Money-back before story approval · Photos deleted 7 days after delivery.</p></section>
+
+  <section>
+    <h2>Questions</h2>
+    <p class="sub"></p>
+    <div class="faq">
+      <details><summary>Is the poster preview really free?</summary><p>Yes. Upload a photo and your names, and we email your poster preview within 24 hours. No payment, no card, no obligation. You only pay if you love it and want the film.</p></details>
+      <details><summary>What photos work best?</summary><p>1–2 clear photos where both faces are visible and well-lit. A selfie together is perfect. Separate photos of each of you also work.</p></details>
+      <details><summary>How fast is delivery?</summary><p>Within 24 hours after you approve your story (Premiere: 12 hours; rush add-on: 6 hours). Valentine's orders close Feb 12 at 23:59 so every film arrives before Feb 14.</p></details>
+      <details><summary>Can I choose the story and the end-credit line?</summary><p>Yes — that's step 3. Pick from story templates (first meeting, long-distance reunion, the proposal, your anniversary…) and write the exact line that appears with your names in the end credits. Nothing is made until you approve.</p></details>
+      <details><summary>What if I don't like it?</summary><p>Before story approval: full refund. After delivery: free revision(s) included in your package. If we miss your approved story (wrong names, wrong people, missing scene), we remake it or refund in full.</p></details>
+      <details><summary>What happens to my photos?</summary><p>They are only used to create your poster and film, never shared or used in samples, and deleted 7 days after delivery.</p></details>
+      <details><summary>Can I gift it to my parents / mom / best friend?</summary><p>Absolutely — anniversary films for parents, a film for mom, and Galentine's films for best friends are some of our favorites. Just upload their photo instead.</p></details>
+    </div>
+  </section>
+
+  <div class="final">
+    <h2>Feb 14 is coming.</h2>
+    <p class="sub">Your free poster takes one photo and 30 seconds.</p>
+    <a class="cta" href="#preview">Get My Free Poster Preview</a>
+    <div class="small">Order by Feb 12 · Delivered in 24 hours</div>
+  </div>
+
+  <footer>Your Love Story, The Movie · A personalized AI short-film studio · Photos used only for your order, deleted after delivery.</footer>
+</div>
+</body>
+</html>
