@@ -106,7 +106,7 @@
     <p class="sub">Five simple steps. You approve everything before we make your film.</p>
     <div class="steps">
       <div class="step"><div class="n">1</div><h3>Free poster</h3><p>Upload a photo, get your movie poster preview within 24h. Free, no card.</p></div>
-      <div class="step"><div class="n">2</div><h3>Pick your package</h3><p>Love the poster? Choose Poster $9, Teaser $10, Classic $19, Deluxe $39 or Premiere $59 and check out.</p></div>
+      <div class="step"><div class="n">2</div><h3>Pick your package</h3><p>Love the poster? Choose Classic, Deluxe or Premiere and check out.</p></div>
       <div class="step"><div class="n">3</div><h3>Approve the story</h3><p>Pick a story (first meeting, long-distance reunion, the proposal…) and your end-credit line. You approve before we start.</p></div>
       <div class="step"><div class="n">4</div><h3>We make your film</h3><p>Our studio generates and edits your film with music and end credits.</p></div>
       <div class="step"><div class="n">5</div><h3>Delivered in 24h</h3><p>Download link + full-resolution poster. Ready to gift on Feb 14.</p></div>
@@ -116,14 +116,14 @@
   <section id="preview">
     <h2>Free poster preview</h2>
     <p class="sub">No payment, no card. We email your poster within 24 hours.</p>
-    <form class="preview" onsubmit="var n=this.querySelector('input[type=text]').value,e=this.querySelector('input[type=email]').value;location.href='mailto:a13259605262@gmail.com?subject='+encodeURIComponent('Free Valentine poster preview - '+n)+'&body='+encodeURIComponent('Names: '+n+'\nReply email: '+e+'\nPlease attach 1-2 clear photos of you two to this email. We reply with your free poster preview within 24 hours.');return false;">
-      <label>Attach 1–2 photos in the email that opens</label>
+    <form class="preview" onsubmit="var n=document.getElementById('names').value,e=document.getElementById('email').value;window.location.href='mailto:a13259605262@gmail.com?subject='+encodeURIComponent('Free Valentine poster preview — '+n)+'&body='+encodeURIComponent('Names: '+n+'\nMy email: '+e+'\n\nPlease attach 1-2 photos of you two to this email before sending. We reply with your free poster preview within 24 hours.');return false;">
+      <label>Upload 1–2 photos of you two</label>
       <div class="upload" onclick="document.getElementById('photo').click()">📷 Click to upload your photo<br><span style="font-size:13px">JPG or PNG · clear faces work best</span></div>
-      <input type="file" id="photo" accept="image/*" multiple hidden onchange="this.previousElementSibling.innerHTML='✓ Photo added — looking good!'">
+      <input type="file" id="photo" accept="image/*" multiple hidden onchange="this.previousElementSibling.innerHTML='✓ Photo selected — attach it to the email that opens next'">
       <label>Your names (for the poster &amp; end credits)</label>
-      <input type="text" placeholder="e.g. Emma &amp; Liam" required>
+      <input type="text" id="names" placeholder="e.g. Emma &amp; Liam" required>
       <label>Your email (we send the poster here)</label>
-      <input type="email" placeholder="you@email.com" required>
+      <input type="email" id="email" placeholder="you@email.com" required>
       <button type="submit">Send My Free Poster →</button>
       <div class="small" style="text-align:center">Your photos are only used to make your poster &amp; film, and deleted 7 days after delivery.</div>
     </form>
@@ -133,20 +133,6 @@
     <h2>Choose your premiere</h2>
     <p class="sub">Every package includes the full-resolution poster and 24-hour delivery.</p>
     <div class="prices">
-      <div class="price">
-        <div class="badge">STARTER</div>
-        <h3>Poster</h3>
-        <div class="amt">$9</div>
-        <ul><li>1 movie poster, full resolution</li><li>Your faces + your names</li><li>Print-ready file</li><li>24-hour delivery</li></ul>
-        <a href="#preview">Start with free poster</a>
-      </div>
-      <div class="price">
-        <div class="badge">TEASER</div>
-        <h3>Teaser</h3>
-        <div class="amt">$10</div>
-        <ul><li>15-second teaser film</li><li>1 movie poster</li><li>End credits with your names</li><li>1080p download · 24-hour delivery</li></ul>
-        <a href="#preview">Start with free poster</a>
-      </div>
       <div class="price">
         <div class="badge">MOST GIFTED</div>
         <h3>Classic</h3>
@@ -190,10 +176,14 @@
         <a href="#preview">Start with free poster</a>
       </div>
     </div>
-    <p class="addons">Add-ons at checkout: vertical version +$9 · extra poster style +$9 · extra scene +$14 · 6-hour rush +$19 · print-ready A3 poster file +$9</p>
+    <p class="addons">Add-ons at checkout: vertical version +$9 · extra poster style +$9 · extra scene +$14 · 6-hour rush +$9 · print-ready A3 poster file +$9</p>
   </section>
 
-  <section><h2>Sample first, pay later</h2><p class="sub">This is a new Valentine's studio offer. Watch the Emma &amp; Liam sample above, get your free poster preview, and only pay if you love it. Secure checkout via Creem / Gumroad (links added at checkout) · Money-back before story approval · Photos deleted 7 days after delivery.</p></section>
+  <section>
+    <h2>See the sample</h2>
+    <p class="sub">Emma &amp; Liam above is our 30-second sample film. Yours is made from your photos, with your names in the end credits.</p>
+    <p class="small" style="text-align:center;margin-top:16px">Secure checkout · Money-back guarantee before story approval · Photos deleted after delivery</p>
+  </section>
 
   <section>
     <h2>Questions</h2>
